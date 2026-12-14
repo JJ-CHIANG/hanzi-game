@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="漢字魔法屋">
+<meta name="theme-color" content="#FFFBF0">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>🧙‍♂️ 漢字魔法變身屋｜小一識字大冒險</title>
+<style>
+  :root {
+    --bg-top: #FFFBF0;
+    --bg-bot: #FEF0D1;
+    --card: #FFFFFF;
+    --ink: #1E293B;
+    --muted: #64748B;
+    --purple: #7C3AED;
+    --purple-dark: #5B21B6;
+    --teal: #0D9488;
+    --teal-dark: #115E59;
+    --orange: #EA580C;
+    --orange-dark: #9A3412;
+    --gold: #D97706;
+    --gold-dark: #92400E;
+    --green: #16A34A;
+    --green-soft: #DCFCE7;
+    --red: #DC2626;
+    --red-soft: #FEE2E2;
+    --radius: 24px;
+
+    /* Default = 大字 */
+    --fs-riddle: 28px;
+    --fs-hero: 96px;
+    --fs-opt: 54px;
+    --fs-rad-opt: 48px;
+    --fs-body: 20px;
+    --fs-sub: 17px;
+    --fs-grid-3: 60px;
+    --fs-grid-4: 46px;
+    --fs-btn: 19px;
+  }
+
+  body.size-xl {
+    --fs-riddle: 35px;
+    --fs-hero: 118px;
+    --fs-opt: 68px;
+    --fs-rad-opt: 60px;
+    --fs-body: 24px;
+    --fs-sub: 20px;
+    --fs-grid-3: 74px;
+    --fs-grid-4: 56px;
+    --fs-btn: 22px;
+  }
+
+  @media (max-width: 600px) {
+    :root {
+      --fs-riddle: 23px;
+      --fs-hero: 80px;
+      --fs-opt: 46px;
+      --fs-rad-opt: 42px;
+      --fs-body: 18px;
+      --fs-sub: 15px;
+      --fs-grid-3: 52px;
+      --fs-grid-4: 38px;
+      --fs-btn: 17px;
+    }
+    body.size-xl {
+      --fs-riddle: 29px;
+      --fs-hero: 96px;
+      --fs-opt: 56px;
+      --fs-rad-opt: 50px;
+      --fs-body: 21px;
+      --fs-sub: 18px;
+      --fs-grid-3: 62px;
+      --fs-grid-4: 45px;
+      --fs-btn: 19px;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans TC", "BiauKai", sans-serif;
+    color: var(--ink);
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  /* Taiwan Elementary School Vertical Bopomofo */
+  .zy-unit {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.05em;
+    line-height: 1.2;
+  }
+  .zy-char { display: inline-block; font-weight: 700; }
+  .zy-bopo {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.35em;
+    line-height: 1.02;
+    margin-left: 0.08em;
+    color: #475569;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+  .zy-col { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .zy-dot { font-size: 0.95em; line-height: 0.55; margin-bottom: 0.06em; }
+  .zy-tone { font-size: 0.95em; line-height: 1; margin-left: 0.02em; align-self: center; }
+  .zy-plain { display: inline; vertical-align: middle; }
+  body.hide-zhuyin .zy-bopo { display: none !important; }
+  .btn-colored .zy-bopo, .tab-btn.active .zy-bopo { color: rgba(255,255,255,0.92); }
+
+  .app-shell {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: max(12px, env(safe-area-inset-top)) 14px max(28px, env(safe-area-inset-bottom));
+  }
+
+  .top-bar {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 2px solid #FDE68A;
+    border-radius: 22px;
+    padding: 12px 16px;
+    box-shadow: 0 6px 18px rgba(217,119,6,0.10);
+    margin-bottom: 14px;
+  }
+  .top-row-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--purple-dark);
+  }
+  .brand-emoji { font-size: 32px; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.12)); }
+  .star-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+    border: 2px solid #F59E0B;
+    color: #92400E;
+    font-weight: 900;
+    font-size: 22px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    box-shadow: 0 3px 0 #D97706;
+    transition: transform 0.2s;
+  }
+  .star-pill.pop { transform: scale(1.18); }
+  .controls-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .ctrl-chip {
+    appearance: none;
+    border: 2px solid #CBD5E1;
+    background: #F8FAFC;
+    color: #334155;
+    font-weight: 800;
+    font-size: 16px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.12s;
+  }
+  .ctrl-chip.on { background: #EDE9FE; border-color: #8B5CF6; color: #5B21B6; }
+  .ctrl-chip:active { transform: scale(0.95); }
+
+  .nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 560px) { .nav-tabs { grid-template-columns: repeat(2, 1fr); } }
+  .tab-btn {
+    appearance: none;
+    border: 2px solid #E2E8F0;
+    background: #FFFFFF;
+    color: #334155;
+    border-radius: 18px;
+    padding: 11px 8px;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-shadow: 0 4px 0 #CBD5E1;
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .tab-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #CBD5E1; }
+  .tab-btn.active[data-tab="stroke"] { background: linear-gradient(135deg, #8B5CF6, #7C3AED); color: #fff; border-color: #6D28D9; box-shadow: 0 4px 0 #5B21B6; }
+  .tab-btn.active[data-tab="radical"] { background: linear-gradient(135deg, #14B8A6, #0D9488); color: #fff; border-color: #0F766E; box-shadow: 0 4px 0 #115E59; }
+  .tab-btn.active[data-tab="impostor"] { background: linear-gradient(135deg, #FB923C, #EA580C); color: #fff; border-color: #C2410C; box-shadow: 0 4px 0 #9A3412; }
+  .tab-btn.active[data-tab="book"] { background: linear-gradient(135deg, #FBBF24, #D97706); color: #fff; border-color: #B45309; box-shadow: 0 4px 0 #92400E; }
+
+  .game-card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 20px;
+    border: 3px solid #F1F5F9;
+    box-shadow: 0 10px 28px rgba(15,23,42,0.08);
+  }
+  @media (max-width: 600px) { .game-card { padding: 16px 14px; } }
+
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 2px dashed #E2E8F0;
+  }
+  .section-title { font-size: 24px; font-weight: 900; display: flex; align-items: center; gap: 8px; }
+  .progress-pill { background: #F1F5F9; color: #334155; font-weight: 800; font-size: 16px; padding: 6px 14px; border-radius: 999px; }
+
+  .stage-box {
+    background: linear-gradient(135deg, #FAF5FF 0%, #EEF2FF 100%);
+    border: 3px solid #DDD6FE;
+    border-radius: 22px;
+    padding: 20px 16px;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .stage-box.teal { background: linear-gradient(135deg, #F0FDFA 0%, #ECFEFF 100%); border-color: #99F6E4; }
+  .stage-box.orange { background: linear-gradient(135deg, #FFF7ED 0%, #FEF3C7 100%); border-color: #FED7AA; }
+
+  .hero-row { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .hero-tile {
+    width: calc(var(--fs-hero) * 1.42);
+    height: calc(var(--fs-hero) * 1.42);
+    background: #FFFFFF;
+    border: 4px solid #8B5CF6;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-hero);
+    font-weight: 900;
+    color: #1E1B4B;
+    box-shadow: 0 8px 0 #C4B5FD;
+    font-family: "BiauKai", "DFKai-SB", "PingFang TC", "Microsoft JhengHei", serif;
+  }
+  .hero-tile.teal-tile { border-color: #14B8A6; box-shadow: 0 8px 0 #99F6E4; color: #134E4A; }
+  .hero-tile.mystery-tile { border-style: dashed; background: #FEF9C3; border-color: #EAB308; box-shadow: 0 8px 0 #FDE047; color: #A16207; }
+  .op-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: calc(var(--fs-body) + 4px);
+    font-weight: 900;
+    padding: 10px 20px;
+    border-radius: 999px;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #F59E0B, #EA580C);
+    box-shadow: 0 4px 0 #B45309;
+  }
+  .op-badge.add { background: linear-gradient(135deg, #22C55E, #16A34A); box-shadow: 0 4px 0 #15803D; }
+  .op-badge.sub { background: linear-gradient(135deg, #3B82F6, #2563EB); box-shadow: 0 4px 0 #1D4ED8; }
+  .op-badge.mov { background: linear-gradient(135deg, #EC4899, #DB2777); box-shadow: 0 4px 0 #9D174D; }
+  .math-sign { font-size: 40px; font-weight: 900; color: #0D9488; }
+
+  .riddle-box {
+    background: #FFFFFF;
+    border: 2px solid #E2E8F0;
+    border-radius: 18px;
+    padding: 16px 18px;
+    font-size: var(--fs-riddle);
+    line-height: 1.75;
+    font-weight: 700;
+    color: #0F172A;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(15,23,42,0.04);
+  }
+
+  .action-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; justify-content: center; }
+  .btn {
+    appearance: none;
+    border: none;
+    border-radius: 16px;
+    padding: 11px 18px;
+    font-size: var(--fs-btn);
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .btn:active { transform: translateY(3px); }
+  .btn-speak { background: #DBEAFE; color: #1E40AF; box-shadow: 0 4px 0 #93C5FD; }
+  .btn-hint { background: #FEF3C7; color: #92400E; box-shadow: 0 4px 0 #FCD34D; }
+  .btn-skip { background: #F1F5F9; color: #475569; box-shadow: 0 4px 0 #CBD5E1; }
+  .btn-primary { background: linear-gradient(135deg, #8B5CF6, #7C3AED); color: #fff; box-shadow: 0 5px 0 #5B21B6; }
+  .btn-teal { background: linear-gradient(135deg, #14B8A6, #0D9488); color: #fff; box-shadow: 0 5px 0 #115E59; }
+  .btn-orange { background: linear-gradient(135deg, #FB923C, #EA580C); color: #fff; box-shadow: 0 5px 0 #9A3412; }
+  .btn-danger { background: #FEE2E2; color: #991B1B; box-shadow: 0 4px 0 #FCA5A5; }
+
+  .hint-drawer {
+    margin-top: 12px;
+    background: #FFFBEB;
+    border: 2px dashed #F59E0B;
+    border-radius: 16px;
+    padding: 12px 16px;
+    font-size: calc(var(--fs-body) + 4px);
+    font-weight: 800;
+    color: #92400E;
+    display: none;
+    animation: fadeUp 0.22s ease;
+  }
+  .hint-drawer.show { display: block; }
+
+  .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
+  @media (min-width: 640px) { .options-grid { grid-template-columns: repeat(4, 1fr); } }
+  .opt-btn {
+    appearance: none;
+    background: #FFFFFF;
+    border: 3px solid #CBD5E1;
+    border-radius: 22px;
+    min-height: 108px;
+    padding: 14px 8px;
+    font-size: var(--fs-opt);
+    font-weight: 900;
+    color: #0F172A;
+    font-family: "BiauKai", "DFKai-SB", "PingFang TC", "Microsoft JhengHei", serif;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #CBD5E1;
+    transition: transform 0.1s, box-shadow 0.1s, background 0.15s, border-color 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .opt-btn.rad-style { font-size: var(--fs-rad-opt); border-color: #99F6E4; box-shadow: 0 6px 0 #5EEAD4; color: #0F766E; }
+  .opt-btn:hover:not(:disabled) { background: #F8FAFC; }
+  .opt-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 #CBD5E1; }
+  .opt-btn.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); box-shadow: 0 4px 0 #FCA5A5; animation: shake 0.35s ease; }
+  .opt-btn.correct { background: var(--green-soft); border-color: var(--green); color: #14532D; box-shadow: 0 6px 0 #86EFAC; transform: scale(1.04); }
+  .opt-btn:disabled { cursor: default; }
+
+  .result-box { margin-top: 18px; border-radius: 22px; padding: 18px; display: none; animation: fadeUp 0.28s ease; }
+  .result-box.show { display: block; }
+  .result-box.win { background: linear-gradient(135deg, #DCFCE7, #ECFCCB); border: 3px solid #22C55E; }
+  .result-box.try { background: #FEF2F2; border: 3px solid #F87171; text-align: center; font-size: calc(var(--fs-body) + 2px); font-weight: 800; color: #B91C1C; }
+  .win-top { display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 12px; }
+  .win-char-card {
+    background: #FFFFFF;
+    border: 3px solid #22C55E;
+    border-radius: 20px;
+    padding: 12px 22px;
+    font-size: calc(var(--fs-hero) * 0.72);
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 0 #86EFAC;
+  }
+  .win-emoji { font-size: 62px; }
+  .win-meta { text-align: center; font-size: calc(var(--fs-body) + 2px); line-height: 1.8; font-weight: 700; color: #14532D; }
+  .win-word-pill { display: inline-block; background: #FFFFFF; border: 2px solid #86EFAC; border-radius: 999px; padding: 4px 16px; margin: 4px 6px; font-size: calc(var(--fs-body) + 4px); color: #166534; }
+
+  .sub-tabs { display: flex; gap: 8px; margin-bottom: 16px; background: #F1F5F9; padding: 6px; border-radius: 18px; }
+  .sub-tab { flex: 1; appearance: none; border: none; background: transparent; color: #475569; font-size: var(--fs-btn); font-weight: 800; padding: 10px 8px; border-radius: 14px; cursor: pointer; transition: all 0.15s; }
+  .sub-tab.active { background: #FFFFFF; color: #0F766E; box-shadow: 0 3px 8px rgba(15,23,42,0.08); }
+  .sub-tab.active.gold { color: #B45309; }
+
+  .factory-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 680px) { .factory-layout { grid-template-columns: 1fr; } }
+  .factory-panel { background: #F8FAFC; border: 2px solid #E2E8F0; border-radius: 20px; padding: 14px; }
+  .panel-label { font-size: var(--fs-body); font-weight: 900; margin-bottom: 10px; color: #0F766E; text-align: center; }
+  .chip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .pick-btn {
+    appearance: none;
+    background: #FFFFFF;
+    border: 2.5px solid #CBD5E1;
+    border-radius: 16px;
+    padding: 10px 4px;
+    cursor: pointer;
+    font-size: 32px;
+    font-weight: 900;
+    color: #1E293B;
+    box-shadow: 0 4px 0 #CBD5E1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s;
+    font-family: "BiauKai", "DFKai-SB", "PingFang TC", sans-serif;
+  }
+  .pick-btn small { font-size: 13px; color: #64748B; font-family: "PingFang TC", sans-serif; margin-top: 2px; }
+  .pick-btn.selected { background: #CCFBF1; border-color: #0D9488; color: #115E59; box-shadow: 0 4px 0 #14B8A6; transform: scale(1.05); }
+  .pick-btn.root-sel.selected { background: #EDE9FE; border-color: #7C3AED; color: #5B21B6; box-shadow: 0 4px 0 #8B5CF6; }
+  .factory-result { margin-top: 16px; border-radius: 22px; padding: 20px; text-align: center; border: 3px solid #99F6E4; background: linear-gradient(135deg, #F0FDFA, #FFFFFF); }
+  .factory-result.monster-mode { border-color: #C084FC; background: linear-gradient(135deg, #FAF5FF, #FFF1F2); }
+  .monster-svg-wrap { display: inline-block; animation: bounceDance 1.4s infinite ease-in-out; }
+
+  .impostor-controls { display: flex; justify-content: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .imp-grid { display: grid; gap: 12px; max-width: 520px; margin: 14px auto; }
+  .imp-grid.g3 { grid-template-columns: repeat(3, 1fr); }
+  .imp-grid.g4 { grid-template-columns: repeat(4, 1fr); }
+  .imp-cell {
+    appearance: none;
+    aspect-ratio: 1 / 1;
+    background: #FFFFFF;
+    border: 3px solid #FDBA74;
+    border-radius: 20px;
+    font-weight: 900;
+    color: #1E293B;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #FED7AA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "BiauKai", "DFKai-SB", "PingFang TC", serif;
+    transition: transform 0.1s, background 0.15s;
+  }
+  .imp-grid.g3 .imp-cell { font-size: var(--fs-grid-3); }
+  .imp-grid.g4 .imp-cell { font-size: var(--fs-grid-4); }
+  .imp-cell:active:not(:disabled) { transform: translateY(4px); }
+  .imp-cell.wrong { background: #FEE2E2; border-color: #EF4444; color: #B91C1C; animation: shake 0.32s ease; }
+  .imp-cell.found { background: #DCFCE7; border-color: #16A34A; color: #14532D; transform: scale(1.07); box-shadow: 0 6px 0 #86EFAC; }
+
+  .badge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 12px; }
+  .badge-card { background: #FFFBEB; border: 3px solid #F59E0B; border-radius: 20px; padding: 16px 12px; text-align: center; box-shadow: 0 5px 0 #FCD34D; }
+  .badge-card.locked { background: #F8FAFC; border-color: #E2E8F0; box-shadow: 0 4px 0 #E2E8F0; opacity: 0.7; filter: grayscale(0.8); }
+  .badge-icon { font-size: 46px; margin-bottom: 6px; }
+  .badge-name { font-size: 20px; font-weight: 900; color: #92400E; }
+  .badge-card.locked .badge-name { color: #64748B; }
+  .badge-desc { font-size: 15px; color: #78350F; margin-top: 6px; line-height: 1.5; }
+  .badge-card.locked .badge-desc { color: #64748B; }
+
+  .hanzi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 12px; }
+  .hanzi-card { appearance: none; background: #FFFFFF; border: 2.5px solid #DDD6FE; border-radius: 18px; padding: 12px 6px; text-align: center; cursor: pointer; box-shadow: 0 4px 0 #DDD6FE; transition: transform 0.1s; }
+  .hanzi-card:active { transform: translateY(3px); }
+  .hanzi-big { font-size: 44px; font-weight: 900; color: #312E81; font-family: "BiauKai", "DFKai-SB", "PingFang TC", serif; }
+  .hanzi-word { font-size: 16px; font-weight: 800; color: #475569; margin-top: 4px; }
+
+  .monster-zoo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+  .monster-card { background: linear-gradient(135deg, #FAF5FF, #FFF1F2); border: 2.5px solid #D8B4FE; border-radius: 20px; padding: 14px; text-align: center; cursor: pointer; box-shadow: 0 5px 0 #E9D5FF; }
+  .monster-card:active { transform: translateY(3px); }
+
+  .empty-state { text-align: center; padding: 36px 16px; color: #64748B; font-size: var(--fs-body); font-weight: 700; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: max(22px, env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(90px);
+    background: #1E293B;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 18px;
+    font-weight: 800;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.22);
+    z-index: 999;
+    transition: transform 0.28s cubic-bezier(.22,1,.36,1);
+    pointer-events: none;
+    max-width: 92vw;
+    text-align: center;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  .confetti-layer { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 998; }
+  .star-particle { position: absolute; font-size: 28px; animation: flyStar 1.05s ease-out forwards; }
+  .hidden { display: none !important; }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(8px); }
+    60% { transform: translateX(-6px); }
+    80% { transform: translateX(6px); }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounceDance {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+  }
+  @keyframes flyStar {
+    0% { opacity: 1; transform: translate(0, 0) scale(0.6) rotate(0deg); }
+    100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.4) rotate(260deg); }
+  }
+</style>
+</head>
+<body>
+<div class="confetti-layer" id="confettiLayer"></div>
+<div class="toast" id="toast"></div>
+
+<div class="app-shell">
+  <header class="top-bar">
+    <div class="top-row-1">
+      <div class="brand">
+        <span class="brand-emoji">🧙‍♂️</span>
+        <span id="brandTitle"></span>
+      </div>
+      <div class="star-pill" id="starPill">⭐ <span id="starCount">0</span></div>
+    </div>
+    <div class="controls-row">
+      <button class="ctrl-chip on" id="btnToggleZy" onclick="toggleZhuyin()"></button>
+      <button class="ctrl-chip" id="btnToggleSize" onclick="toggleSize()"></button>
+      <button class="ctrl-chip on" id="btnToggleSound" onclick="toggleSound()"></button>
+    </div>
+  </header>
+
+  <nav class="nav-tabs">
+    <button class="tab-btn active" data-tab="stroke" onclick="switchTab('stroke')">✨ <span data-zy="一筆變身"></span></button>
+    <button class="tab-btn" data-tab="radical" onclick="switchTab('radical')">🧪 <span data-zy="部首合體"></span></button>
+    <button class="tab-btn" data-tab="impostor" onclick="switchTab('impostor')">🕵️ <span data-zy="國字抓臥底"></span></button>
+    <button class="tab-btn" data-tab="book" onclick="switchTab('book')">🏆 <span data-zy="魔法圖鑑"></span></button>
+  </nav>
+
+  <section class="game-card" id="tab-stroke">
+    <div class="section-head">
+      <div class="section-title" style="color:var(--purple-dark)">✨ <span data-zy="一筆變身魔法"></span></div>
+      <div class="progress-pill" id="strokeProgress"></div>
+    </div>
+    <div class="stage-box">
+      <div class="hero-row">
+        <div class="hero-tile" id="strokeBaseTile">日</div>
+        <div class="op-badge add" id="strokeOpBadge"></div>
+        <div class="hero-tile mystery-tile" id="strokeTargetTile">？</div>
+      </div>
+      <div class="riddle-box" id="strokeRiddle"></div>
+      <div class="action-row">
+        <button class="btn btn-speak" onclick="speakStrokeRiddle()">🔊 <span data-zy="唸題目"></span></button>
+        <button class="btn btn-hint" id="strokeHintBtn" onclick="toggleStrokeHint()">💡 <span data-zy="偷看一點線索"></span></button>
+        <button class="btn btn-skip" onclick="nextStrokeQuestion(true)">🔀 <span data-zy="換一題"></span></button>
+      </div>
+      <div class="hint-drawer" id="strokeHintDrawer"></div>
+    </div>
+    <div class="options-grid" id="strokeOptions"></div>
+    <div class="result-box" id="strokeResult"></div>
+  </section>
+
+  <section class="game-card hidden" id="tab-radical">
+    <div class="section-head">
+      <div class="section-title" style="color:var(--teal-dark)">🧪 <span data-zy="部首合體實驗室"></span></div>
+      <div class="progress-pill" id="radicalProgress"></div>
+    </div>
+    <div class="sub-tabs">
+      <button class="sub-tab active" id="subMissionBtn" onclick="switchRadicalMode('mission')">🎯 <span data-zy="任務合體"></span></button>
+      <button class="sub-tab" id="subFactoryBtn" onclick="switchRadicalMode('factory')">🔮 <span data-zy="怪獸工廠"></span></button>
+    </div>
+
+    <div id="radical-mission-view">
+      <div class="stage-box teal">
+        <div class="hero-row">
+          <div class="hero-tile mystery-tile" id="radSlotTile">？</div>
+          <div class="math-sign">＋</div>
+          <div class="hero-tile teal-tile" id="radRootTile">包</div>
+          <div class="math-sign">＝</div>
+          <div class="hero-tile mystery-tile" id="radAnsTile">？</div>
+        </div>
+        <div class="riddle-box" id="radRiddle"></div>
+        <div class="action-row">
+          <button class="btn btn-speak" onclick="speakRadicalRiddle()">🔊 <span data-zy="唸題目"></span></button>
+          <button class="btn btn-hint" id="radHintBtn" onclick="toggleRadicalHint()">💡 <span data-zy="偷看一點線索"></span></button>
+          <button class="btn btn-skip" onclick="nextRadicalQuestion(true)">🔀 <span data-zy="換一題"></span></button>
+        </div>
+        <div class="hint-drawer" id="radHintDrawer"></div>
+      </div>
+      <div class="options-grid" id="radOptions"></div>
+      <div class="result-box" id="radResult"></div>
+    </div>
+
+    <div id="radical-factory-view" class="hidden">
+      <div class="riddle-box" style="margin-bottom:14px; text-align:center; font-size:var(--fs-body);">
+        <span data-zy="選一個部首，再選一個字根，看看會合體成什麼！"></span>
+      </div>
+      <div class="factory-layout">
+        <div class="factory-panel">
+          <div class="panel-label">1️⃣ <span data-zy="點選左邊部首"></span></div>
+          <div class="chip-grid" id="factoryRadGrid"></div>
+        </div>
+        <div class="factory-panel">
+          <div class="panel-label" style="color:var(--purple-dark)">2️⃣ <span data-zy="點選右邊字根"></span></div>
+          <div class="chip-grid" id="factoryRootGrid"></div>
+        </div>
+      </div>
+      <div class="factory-result" id="factoryResult"></div>
+    </div>
+  </section>
+
+  <section class="game-card hidden" id="tab-impostor">
+    <div class="section-head">
+      <div class="section-title" style="color:var(--orange-dark)">🕵️ <span data-zy="國字抓臥底"></span></div>
+      <div class="progress-pill" id="impostorProgress"></div>
+    </div>
+    <div class="stage-box orange">
+      <div class="riddle-box" style="text-align:center;">
+        <span data-zy="有一個字長[ㄓㄤˇ]得跟別人不一樣，快點抓出來！"></span>
+      </div>
+      <div class="impostor-controls" style="margin-top:12px;">
+        <button class="btn btn-orange btn-colored" id="btnGrid3" onclick="setImpostorSize(3)">3×3 <span data-zy="簡單"></span></button>
+        <button class="btn btn-skip" id="btnGrid4" onclick="setImpostorSize(4)">4×4 <span data-zy="挑戰"></span></button>
+        <button class="btn btn-skip" onclick="nextImpostor(true)">🔀 <span data-zy="換一組"></span></button>
+      </div>
+    </div>
+    <div class="imp-grid g3" id="impostorGrid"></div>
+    <div class="result-box" id="impostorResult"></div>
+  </section>
+
+  <section class="game-card hidden" id="tab-book">
+    <div class="section-head">
+      <div class="section-title" style="color:var(--gold-dark)">🏆 <span data-zy="魔法圖鑑與貼紙冊"></span></div>
+      <div class="progress-pill" id="bookStats"></div>
+    </div>
+    <div class="sub-tabs">
+      <button class="sub-tab active gold" id="bookTabBadges" onclick="switchBookTab('badges')">🏅 <span data-zy="魔法獎章牆"></span></button>
+      <button class="sub-tab gold" id="bookTabHanzi" onclick="switchBookTab('hanzi')">📖 <span data-zy="收集到的國字"></span></button>
+      <button class="sub-tab gold" id="bookTabMonsters" onclick="switchBookTab('monsters')">👾 <span data-zy="我的假字怪獸園"></span></button>
+    </div>
+    <div id="bookContent"></div>
+    <div style="text-align:center; margin-top:26px; padding-top:16px; border-top:2px dashed #E2E8F0;">
+      <button class="btn btn-danger" onclick="confirmResetProgress()">🗑️ <span data-zy="重[ㄔㄨㄥˊ]置全部進度"></span></button>
+    </div>
+  </section>
+</div>
+
+<script>
+const APP_DATA = {"ZY_MAP":{"一":"ㄧ","丁":"ㄉㄧㄥ","七":"ㄑㄧ","丈":"ㄓㄤˋ","三":"ㄙㄢ","上":"ㄕㄤˋ","下":"ㄒㄧㄚˋ","不":"ㄅㄨˋ","且":"ㄑㄧㄝˇ","世":"ㄕˋ","中":"ㄓㄨㄥ","丸":"ㄨㄢˊ","主":"ㄓㄨˇ","之":"ㄓ","乖":"ㄍㄨㄞ","九":"ㄐㄧㄡˇ","也":"ㄧㄝˇ","乾":"ㄍㄢ","了":"ㄌㄜ˙","予":"ㄩˇ","事":"ㄕˋ","二":"ㄦˋ","互":"ㄏㄨˋ","五":"ㄨˇ","些":"ㄒㄧㄝ","交":"ㄐㄧㄠ","享":"ㄒㄧㄤˇ","亮":"ㄌㄧㄤˋ","人":"ㄖㄣˊ","什":"ㄕㄣˊ","仃":"ㄉㄧㄥ","今":"ㄐㄧㄣ","介":"ㄐㄧㄝˋ","仔":"ㄗˇ","他":"ㄊㄚ","代":"ㄉㄞˋ","以":"ㄧˇ","仰":"ㄧㄤˇ","任":"ㄖㄣˋ","仿":"ㄈㄤˇ","伍":"ㄨˇ","伏":"ㄈㄨˊ","休":"ㄒㄧㄡ","伙":"ㄏㄨㄛˇ","伯":"ㄅㄛˊ","估":"ㄍㄨ","伴":"ㄅㄢˋ","伶":"ㄌㄧㄥˊ","伸":"ㄕㄣ","但":"ㄉㄢˋ","位":"ㄨㄟˋ","低":"ㄉㄧ","住":"ㄓㄨˋ","何":"ㄏㄜˊ","作":"ㄗㄨㄛˋ","你":"ㄋㄧˇ","來":"ㄌㄞˊ","例":"ㄌㄧˋ","俠":"ㄒㄧㄚˊ","個":"ㄍㄜ˙","倍":"ㄅㄟˋ","們":"ㄇㄣ˙","候":"ㄏㄡˋ","借":"ㄐㄧㄝˋ","倩":"ㄑㄧㄢˋ","假":"ㄐㄧㄚˇ","偏":"ㄆㄧㄢ","做":"ㄗㄨㄛˋ","停":"ㄊㄧㄥˊ","偵":"ㄓㄣ","偷":"ㄊㄡ","傘":"ㄙㄢˇ","傢":"ㄐㄧㄚ","像":"ㄒㄧㄤˋ","元":"ㄩㄢˊ","兆":"ㄓㄠˋ","先":"ㄒㄧㄢ","光":"ㄍㄨㄤ","免":"ㄇㄧㄢˇ","兒":"ㄦˊ","兔":"ㄊㄨˋ","入":"ㄖㄨˋ","內":"ㄋㄟˋ","全":"ㄑㄩㄢˊ","兩":"ㄌㄧㄤˇ","八":"ㄅㄚ","公":"ㄍㄨㄥ","其":"ㄑㄧˊ","具":"ㄐㄩˋ","冊":"ㄘㄜˋ","再":"ㄗㄞˋ","冒":"ㄇㄠˋ","冠":"ㄍㄨㄢ","冬":"ㄉㄨㄥ","冰":"ㄅㄧㄥ","冷":"ㄌㄥˇ","凝":"ㄋㄧㄥˊ","出":"ㄔㄨ","刀":"ㄉㄠ","分":"ㄈㄣ","別":"ㄅㄧㄝˊ","到":"ㄉㄠˋ","刷":"ㄕㄨㄚ","前":"ㄑㄧㄢˊ","剛":"ㄍㄤ","創":"ㄔㄨㄤˋ","力":"ㄌㄧˋ","功":"ㄍㄨㄥ","加":"ㄐㄧㄚ","勇":"ㄩㄥˇ","動":"ㄉㄨㄥˋ","務":"ㄨˋ","勞":"ㄌㄠˊ","勤":"ㄑㄧㄣˊ","勵":"ㄌㄧˋ","包":"ㄅㄠ","匣":"ㄒㄧㄚˊ","十":"ㄕˊ","千":"ㄑㄧㄢ","升":"ㄕㄥ","午":"ㄨˇ","半":"ㄅㄢˋ","博":"ㄅㄛˊ","卷":"ㄐㄩㄢˋ","原":"ㄩㄢˊ","厲":"ㄌㄧˋ","去":"ㄑㄩˋ","又":"ㄧㄡˋ","友":"ㄧㄡˇ","反":"ㄈㄢˇ","取":"ㄑㄩˇ","受":"ㄕㄡˋ","口":"ㄎㄡˇ","古":"ㄍㄨˇ","句":"ㄐㄩˋ","只":"ㄓˇ","叫":"ㄐㄧㄠˋ","叮":"ㄉㄧㄥ","可":"ㄎㄜˇ","台":"ㄊㄞˊ","右":"ㄧㄡˋ","吃":"ㄔ","各":"ㄍㄜˋ","合":"ㄏㄜˊ","同":"ㄊㄨㄥˊ","名":"ㄇㄧㄥˊ","吐":"ㄊㄨˇ","向":"ㄒㄧㄤˋ","吧":"ㄅㄚ˙","吵":"ㄔㄠˇ","吹":"ㄔㄨㄟ","吼":"ㄏㄡˇ","呀":"ㄧㄚ˙","呢":"ㄋㄜ˙","味":"ㄨㄟˋ","呵":"ㄏㄜ","呼":"ㄏㄨ","咆":"ㄆㄠˊ","和":"ㄏㄜˊ","咕":"ㄍㄨ","咚":"ㄉㄨㄥ","咪":"ㄇㄧ","咬":"ㄧㄠˇ","品":"ㄆㄧㄣˇ","哇":"ㄨㄚ","哞":"ㄇㄡ","哥":"ㄍㄜ","哨":"ㄕㄠˋ","哪":"ㄋㄚˇ","哮":"ㄒㄧㄠ","唱":"ㄔㄤˋ","唸":"ㄋㄧㄢˋ","啃":"ㄎㄣˇ","問":"ㄨㄣˋ","啦":"ㄌㄚ˙","啪":"ㄆㄚ","喊":"ㄏㄢˇ","喔":"ㄛ˙","喘":"ㄔㄨㄢˇ","喜":"ㄒㄧˇ","喝":"ㄏㄜ","喧":"ㄒㄩㄢ","單":"ㄉㄢ","嗎":"ㄇㄚ˙","嗓":"ㄙㄤˇ","嗡":"ㄨㄥ","嘆":"ㄊㄢˋ","嘴":"ㄗㄨㄟˇ","噴":"ㄆㄣ","噹":"ㄉㄤ","嚏":"ㄊㄧˋ","嚕":"ㄌㄨ","囉":"ㄌㄨㄛ˙","四":"ㄙˋ","回":"ㄏㄨㄟˊ","因":"ㄧㄣ","圈":"ㄑㄩㄢ","國":"ㄍㄨㄛˊ","園":"ㄩㄢˊ","圓":"ㄩㄢˊ","圖":"ㄊㄨˊ","土":"ㄊㄨˇ","在":"ㄗㄞˋ","地":"ㄉㄧˋ","坐":"ㄗㄨㄛˋ","坡":"ㄆㄛ","垂":"ㄔㄨㄟˊ","埋":"ㄇㄞˊ","城":"ㄔㄥˊ","堅":"ㄐㄧㄢ","堆":"ㄉㄨㄟ","堡":"ㄅㄠˇ","場":"ㄔㄤˇ","塊":"ㄎㄨㄞˋ","塘":"ㄊㄤˊ","壁":"ㄅㄧˋ","壓":"ㄧㄚ","士":"ㄕˋ","外":"ㄨㄞˋ","多":"ㄉㄨㄛ","夜":"ㄧㄝˋ","夥":"ㄏㄨㄛˇ","大":"ㄉㄚˋ","天":"ㄊㄧㄢ","太":"ㄊㄞˋ","夫":"ㄈㄨ","失":"ㄕ","奇":"ㄑㄧˊ","奔":"ㄅㄣ","套":"ㄊㄠˋ","女":"ㄋㄩˇ","奶":"ㄋㄞˇ","她":"ㄊㄚ","好":"ㄏㄠˇ","如":"ㄖㄨˊ","妙":"ㄇㄧㄠˋ","妹":"ㄇㄟˋ","姊":"ㄐㄧㄝˇ","始":"ㄕˇ","姑":"ㄍㄨ","姓":"ㄒㄧㄥˋ","姨":"ㄧˊ","媽":"ㄇㄚ","嬌":"ㄐㄧㄠ","子":"ㄗ˙","字":"ㄗˋ","季":"ㄐㄧˋ","孤":"ㄍㄨ","孩":"ㄏㄞˊ","孫":"ㄙㄨㄣ","學":"ㄒㄩㄝˊ","宇":"ㄩˇ","守":"ㄕㄡˇ","安":"ㄢ","完":"ㄨㄢˊ","宙":"ㄓㄡˋ","定":"ㄉㄧㄥˋ","室":"ㄕˋ","害":"ㄏㄞˋ","家":"ㄐㄧㄚ","容":"ㄖㄨㄥˊ","實":"ㄕˊ","寫":"ㄒㄧㄝˇ","寬":"ㄎㄨㄢ","寵":"ㄔㄨㄥˇ","寶":"ㄅㄠˇ","專":"ㄓㄨㄢ","對":"ㄉㄨㄟˋ","導":"ㄉㄠˇ","小":"ㄒㄧㄠˇ","少":"ㄕㄠˇ","尚":"ㄕㄤˋ","尤":"ㄧㄡˊ","就":"ㄐㄧㄡˋ","尾":"ㄨㄟˇ","屁":"ㄆㄧˋ","居":"ㄐㄩ","屋":"ㄨ","屑":"ㄒㄧㄝˋ","山":"ㄕㄢ","岸":"ㄢˋ","工":"ㄍㄨㄥ","左":"ㄗㄨㄛˇ","巨":"ㄐㄩˋ","巫":"ㄨ","差":"ㄔㄚ","己":"ㄐㄧˇ","已":"ㄧˇ","巳":"ㄙˋ","巴":"ㄅㄚ","市":"ㄕˋ","帥":"ㄕㄨㄞˋ","師":"ㄕ","帶":"ㄉㄞˋ","常":"ㄔㄤˊ","帽":"ㄇㄠˋ","幫":"ㄅㄤ","干":"ㄍㄢ","平":"ㄆㄧㄥˊ","年":"ㄋㄧㄢˊ","幹":"ㄍㄢˋ","幾":"ㄐㄧˇ","底":"ㄉㄧˇ","店":"ㄉㄧㄢˋ","度":"ㄉㄨˋ","座":"ㄗㄨㄛˋ","庭":"ㄊㄧㄥˊ","廚":"ㄔㄨˊ","廟":"ㄇㄧㄠˋ","廠":"ㄔㄤˇ","廣":"ㄍㄨㄤˇ","廳":"ㄊㄧㄥ","建":"ㄐㄧㄢˋ","式":"ㄕˋ","引":"ㄧㄣˇ","張":"ㄓㄤ","彈":"ㄊㄢˊ","彎":"ㄨㄢ","彙":"ㄏㄨㄟˋ","形":"ㄒㄧㄥˊ","彩":"ㄘㄞˇ","影":"ㄧㄥˇ","往":"ㄨㄤˇ","待":"ㄉㄞ","很":"ㄏㄣˇ","後":"ㄏㄡˋ","得":"ㄉㄜ˙","從":"ㄘㄨㄥˊ","微":"ㄨㄟˊ","心":"ㄒㄧㄣ","必":"ㄅㄧˋ","忍":"ㄖㄣˇ","忙":"ㄇㄤˊ","忠":"ㄓㄨㄥ","快":"ㄎㄨㄞˋ","念":"ㄋㄧㄢˋ","怎":"ㄗㄣˇ","怕":"ㄆㄚˋ","思":"ㄙ","怡":"ㄧˊ","怪":"ㄍㄨㄞˋ","悟":"ㄨˋ","情":"ㄑㄧㄥˊ","恭":"ㄍㄨㄥ","想":"ㄒㄧㄤˇ","意":"ㄧˋ","愛":"ㄞˋ","感":"ㄍㄢˇ","慢":"ㄇㄢˋ","慶":"ㄑㄧㄥˋ","應":"ㄧㄥ","懷":"ㄏㄨㄞˊ","成":"ㄔㄥˊ","我":"ㄨㄛˇ","或":"ㄏㄨㄛˋ","戰":"ㄓㄢˋ","戳":"ㄔㄨㄛ","戴":"ㄉㄞˋ","房":"ㄈㄤˊ","所":"ㄙㄨㄛˇ","扁":"ㄅㄧㄢˇ","手":"ㄕㄡˇ","打":"ㄉㄚˇ","扛":"ㄎㄤˊ","找":"ㄓㄠˇ","抄":"ㄔㄠ","把":"ㄅㄚˇ","抓":"ㄓㄨㄚ","抖":"ㄉㄡˇ","披":"ㄆㄧ","抬":"ㄊㄞˊ","抱":"ㄅㄠˋ","抽":"ㄔㄡ","拄":"ㄓㄨˇ","拉":"ㄌㄚ","拍":"ㄆㄞ","拜":"ㄅㄞˋ","拱":"ㄍㄨㄥˇ","拼":"ㄆㄧㄣ","拿":"ㄋㄚˊ","指":"ㄓˇ","按":"ㄢˋ","挑":"ㄊㄧㄠ","挺":"ㄊㄧㄥˇ","捺":"ㄋㄚˋ","掉":"ㄉㄧㄠˋ","掌":"ㄓㄤˇ","排":"ㄆㄞˊ","掛":"ㄍㄨㄚˋ","探":"ㄊㄢˋ","提":"ㄊㄧˊ","換":"ㄏㄨㄢˋ","握":"ㄨㄛˋ","揮":"ㄏㄨㄟ","搖":"ㄧㄠˊ","搬":"ㄅㄢ","搭":"ㄉㄚ","摟":"ㄌㄡˇ","摺":"ㄓㄜˊ","撇":"ㄆㄧㄝˇ","撐":"ㄔㄥ","撒":"ㄙㄚ","撲":"ㄆㄨ","擁":"ㄩㄥˇ","擅":"ㄕㄢˋ","擊":"ㄐㄧˊ","操":"ㄘㄠ","支":"ㄓ","收":"ㄕㄡ","改":"ㄍㄞˇ","放":"ㄈㄤˋ","故":"ㄍㄨˋ","散":"ㄙㄢˋ","敲":"ㄑㄧㄠ","整":"ㄓㄥˇ","數":"ㄕㄨˋ","文":"ㄨㄣˊ","斗":"ㄉㄡˇ","料":"ㄌㄧㄠˋ","斜":"ㄒㄧㄝˊ","新":"ㄒㄧㄣ","方":"ㄈㄤ","旁":"ㄆㄤˊ","日":"ㄖˋ","旦":"ㄉㄢˋ","早":"ㄗㄠˇ","昆":"ㄎㄨㄣ","明":"ㄇㄧㄥˊ","星":"ㄒㄧㄥ","是":"ㄕˋ","時":"ㄕˊ","晚":"ㄨㄢˇ","晨":"ㄔㄣˊ","晴":"ㄑㄧㄥˊ","晶":"ㄐㄧㄥ","暖":"ㄋㄨㄢˇ","暢":"ㄔㄤˋ","曰":"ㄩㄝ","曲":"ㄑㄩ","書":"ㄕㄨ","最":"ㄗㄨㄟˋ","會":"ㄏㄨㄟˋ","月":"ㄩㄝˋ","有":"ㄧㄡˇ","朋":"ㄆㄥˊ","服":"ㄈㄨˊ","期":"ㄑㄧˊ","木":"ㄇㄨˋ","未":"ㄨㄟˋ","末":"ㄇㄛˋ","本":"ㄅㄣˇ","朵":"ㄉㄨㄛˇ","材":"ㄘㄞˊ","村":"ㄘㄨㄣ","杖":"ㄓㄤˋ","杠":"ㄍㄤˋ","杯":"ㄅㄟ","東":"ㄉㄨㄥ","松":"ㄙㄨㄥ","板":"ㄅㄢˇ","林":"ㄌㄧㄣˊ","果":"ㄍㄨㄛˇ","枝":"ㄓ","枯":"ㄎㄨ","枴":"ㄍㄨㄞˇ","架":"ㄐㄧㄚˋ","柄":"ㄅㄧㄥˇ","柏":"ㄅㄛˊ","柔":"ㄖㄡˊ","柯":"ㄎㄜ","柱":"ㄓㄨˋ","核":"ㄏㄜˊ","根":"ㄍㄣ","格":"ㄍㄜˊ","案":"ㄢˋ","桃":"ㄊㄠˊ","桌":"ㄓㄨㄛ","梁":"ㄌㄧㄤˊ","條":"ㄊㄧㄠˊ","梢":"ㄕㄠ","棉":"ㄇㄧㄢˊ","棍":"ㄍㄨㄣˋ","棒":"ㄅㄤˋ","森":"ㄙㄣ","椅":"ㄧˇ","植":"ㄓˊ","概":"ㄍㄞˋ","樂":"ㄌㄜˋ","模":"ㄇㄛˊ","樣":"ㄧㄤˋ","樹":"ㄕㄨˋ","橋":"ㄑㄧㄠˊ","橙":"ㄔㄥˊ","機":"ㄐㄧ","橫":"ㄏㄥˊ","次":"ㄘˋ","歡":"ㄏㄨㄢ","正":"ㄓㄥˋ","步":"ㄅㄨˋ","歲":"ㄙㄨㄟˋ","殼":"ㄎㄜˊ","母":"ㄇㄨˇ","每":"ㄇㄟˇ","比":"ㄅㄧˇ","毛":"ㄇㄠˊ","氏":"ㄕˋ","氣":"ㄑㄧˋ","水":"ㄕㄨㄟˇ","汀":"ㄊㄧㄥ","汁":"ㄓ","江":"ㄐㄧㄤ","池":"ㄔˊ","汪":"ㄨㄤ","沒":"ㄇㄟˊ","沙":"ㄕㄚ","河":"ㄏㄜˊ","油":"ㄧㄡˊ","治":"ㄓˋ","泉":"ㄑㄩㄢˊ","泊":"ㄅㄛˊ","法":"ㄈㄚˇ","泡":"ㄆㄠˋ","波":"ㄅㄛ","泥":"ㄋㄧˊ","注":"ㄓㄨˋ","泳":"ㄩㄥˇ","洗":"ㄒㄧˇ","洞":"ㄉㄨㄥˋ","活":"ㄏㄨㄛˊ","流":"ㄌㄧㄡˊ","浪":"ㄌㄤˋ","海":"ㄏㄞˇ","消":"ㄒㄧㄠ","涼":"ㄌㄧㄤˊ","淨":"ㄐㄧㄥˋ","清":"ㄑㄧㄥ","減":"ㄐㄧㄢˇ","游":"ㄧㄡˊ","溜":"ㄌㄧㄡ","溪":"ㄒㄧ","溫":"ㄨㄣ","滋":"ㄗ","滾":"ㄍㄨㄣˇ","滿":"ㄇㄢˇ","漂":"ㄆㄧㄠˋ","漏":"ㄌㄡˋ","演":"ㄧㄢˇ","漢":"ㄏㄢˋ","潔":"ㄐㄧㄝˊ","澄":"ㄔㄥˊ","澡":"ㄗㄠˇ","灘":"ㄊㄢ","火":"ㄏㄨㄛˇ","炒":"ㄔㄠˇ","炮":"ㄆㄠˋ","炷":"ㄓㄨˋ","為":"ㄨㄟˋ","烏":"ㄨ","烤":"ㄎㄠˇ","烹":"ㄆㄥ","無":"ㄨˊ","然":"ㄖㄢˊ","照":"ㄓㄠˋ","煮":"ㄓㄨˇ","熱":"ㄖㄜˋ","燃":"ㄖㄢˊ","燈":"ㄉㄥ","燭":"ㄓㄨˊ","爆":"ㄅㄠˋ","爐":"ㄌㄨˊ","爪":"ㄓㄨㄚˇ","爸":"ㄅㄚˋ","牆":"ㄑㄧㄤˊ","片":"ㄆㄧㄢˋ","版":"ㄅㄢˇ","牙":"ㄧㄚˊ","牛":"ㄋㄧㄡˊ","牠":"ㄊㄚ","物":"ㄨˋ","特":"ㄊㄜˋ","犬":"ㄑㄩㄢˇ","狗":"ㄍㄡˇ","猜":"ㄘㄞ","獅":"ㄕ","獎":"ㄐㄧㄤˇ","獲":"ㄏㄨㄛˋ","獵":"ㄌㄧㄝˋ","獸":"ㄕㄡˋ","玉":"ㄩˋ","王":"ㄨㄤˊ","玩":"ㄨㄢˊ","玻":"ㄅㄛ","珍":"ㄓㄣ","班":"ㄅㄢ","現":"ㄒㄧㄢˋ","球":"ㄑㄧㄡˊ","理":"ㄌㄧˇ","璃":"ㄌㄧˊ","瓜":"ㄍㄨㄚ","甜":"ㄊㄧㄢˊ","生":"ㄕㄥ","用":"ㄩㄥˋ","田":"ㄊㄧㄢˊ","由":"ㄧㄡˊ","甲":"ㄐㄧㄚˇ","申":"ㄕㄣ","男":"ㄋㄢˊ","界":"ㄐㄧㄝˋ","畫":"ㄏㄨㄚˋ","當":"ㄉㄤ","疑":"ㄧˊ","疼":"ㄊㄥˊ","病":"ㄅㄧㄥˋ","痛":"ㄊㄨㄥˋ","瘦":"ㄕㄡˋ","療":"ㄌㄧㄠˊ","癢":"ㄧㄤˇ","登":"ㄉㄥ","發":"ㄈㄚ","白":"ㄅㄞˊ","百":"ㄅㄞˇ","皂":"ㄗㄠˋ","的":"ㄉㄜ˙","皇":"ㄏㄨㄤˊ","皮":"ㄆㄧˊ","盒":"ㄏㄜˊ","盔":"ㄎㄨㄟ","盛":"ㄕㄥˋ","盤":"ㄆㄢˊ","盪":"ㄉㄤˋ","目":"ㄇㄨˋ","盯":"ㄉㄧㄥ","盲":"ㄇㄤˊ","直":"ㄓˊ","相":"ㄒㄧㄤ","看":"ㄎㄢˋ","真":"ㄓㄣ","眨":"ㄓㄚˇ","眼":"ㄧㄢˇ","睛":"ㄐㄧㄥ","短":"ㄉㄨㄢˇ","石":"ㄕˊ","砍":"ㄎㄢˇ","砲":"ㄆㄠˋ","破":"ㄆㄛˋ","硬":"ㄧㄥˋ","碎":"ㄙㄨㄟˋ","碰":"ㄆㄥˋ","確":"ㄑㄩㄝˋ","碼":"ㄇㄚˇ","示":"ㄕˋ","祝":"ㄓㄨˋ","神":"ㄕㄣˊ","禮":"ㄌㄧˇ","禾":"ㄏㄜˊ","秋":"ㄑㄧㄡ","科":"ㄎㄜ","移":"ㄧˊ","種":"ㄓㄨㄥˇ","稱":"ㄔㄥ","稻":"ㄉㄠˋ","積":"ㄐㄧ","穗":"ㄙㄨㄟˋ","穩":"ㄨㄣˇ","空":"ㄎㄨㄥ","穿":"ㄔㄨㄢ","窗":"ㄔㄨㄤ","立":"ㄌㄧˋ","站":"ㄓㄢˋ","章":"ㄓㄤ","童":"ㄊㄨㄥˊ","端":"ㄉㄨㄢ","笑":"ㄒㄧㄠˋ","符":"ㄈㄨˊ","第":"ㄉㄧˋ","筆":"ㄅㄧˇ","筒":"ㄊㄨㄥˇ","答":"ㄉㄚˊ","算":"ㄙㄨㄢˋ","節":"ㄐㄧㄝˊ","築":"ㄓㄨˊ","篷":"ㄆㄥˊ","簡":"ㄐㄧㄢˇ","簧":"ㄏㄨㄤˊ","簿":"ㄅㄨˋ","米":"ㄇㄧˇ","粉":"ㄈㄣˇ","粒":"ㄌㄧˋ","粗":"ㄘㄨ","精":"ㄐㄧㄥ","糖":"ㄊㄤˊ","糸":"ㄇㄧˋ","紀":"ㄐㄧˋ","約":"ㄩㄝ","紅":"ㄏㄨㄥˊ","紋":"ㄨㄣˊ","紙":"ㄓˇ","級":"ㄐㄧˊ","索":"ㄙㄨㄛˇ","紫":"ㄗˇ","累":"ㄌㄟˋ","細":"ㄒㄧˋ","紹":"ㄕㄠˋ","終":"ㄓㄨㄥ","組":"ㄗㄨˇ","結":"ㄐㄧㄝˊ","絡":"ㄌㄨㄛˋ","給":"ㄍㄟˇ","統":"ㄊㄨㄥˇ","絲":"ㄙ","綁":"ㄅㄤˇ","經":"ㄐㄧㄥ","綠":"ㄌㄩˋ","緊":"ㄐㄧㄣˇ","線":"ㄒㄧㄢˋ","編":"ㄅㄧㄢ","總":"ㄗㄨㄥˇ","繩":"ㄕㄥˊ","繪":"ㄏㄨㄟˋ","置":"ㄓˋ","美":"ㄇㄟˇ","群":"ㄑㄩㄣˊ","翅":"ㄔˋ","習":"ㄒㄧˊ","翔":"ㄒㄧㄤˊ","翹":"ㄑㄧㄠˋ","翻":"ㄈㄢ","老":"ㄌㄠˇ","考":"ㄎㄠˇ","者":"ㄓㄜˇ","而":"ㄦˊ","耳":"ㄦˇ","聯":"ㄌㄧㄢˊ","聰":"ㄘㄨㄥ","聲":"ㄕㄥ","聽":"ㄊㄧㄥ","肚":"ㄉㄨˋ","肥":"ㄈㄟˊ","肩":"ㄐㄧㄢ","背":"ㄅㄟˋ","胎":"ㄊㄞ","胖":"ㄆㄤˋ","胞":"ㄅㄠ","胸":"ㄒㄩㄥ","能":"ㄋㄥˊ","脆":"ㄘㄨㄟˋ","腰":"ㄧㄠ","腳":"ㄐㄧㄠˇ","腿":"ㄊㄨㄟˇ","膀":"ㄅㄤˇ","膽":"ㄉㄢˇ","臂":"ㄅㄧˋ","臉":"ㄌㄧㄢˇ","臥":"ㄨㄛˋ","自":"ㄗˋ","與":"ㄩˇ","舉":"ㄐㄩˇ","舒":"ㄕㄨ","舞":"ㄨˇ","船":"ㄔㄨㄢˊ","色":"ㄙㄜˋ","花":"ㄏㄨㄚ","苗":"ㄇㄧㄠˊ","苦":"ㄎㄨˇ","英":"ㄧㄥ","茶":"ㄔㄚˊ","茸":"ㄖㄨㄥˊ","草":"ㄘㄠˇ","荷":"ㄏㄜˊ","莓":"ㄇㄟˊ","菜":"ㄘㄞˋ","萎":"ㄨㄟ","萬":"ㄨㄢˋ","落":"ㄌㄨㄛˋ","葉":"ㄧㄝˋ","著":"ㄓㄜ˙","蓋":"ㄍㄞˋ","蔥":"ㄘㄨㄥ","蔬":"ㄕㄨ","薩":"ㄙㄚˋ","藍":"ㄌㄢˊ","藏":"ㄘㄤˊ","蘋":"ㄆㄧㄥˊ","處":"ㄔㄨˋ","號":"ㄏㄠˋ","虫":"ㄔㄨㄥˊ","虹":"ㄏㄨㄥˊ","蚊":"ㄨㄣˊ","蚓":"ㄧㄣˇ","蚯":"ㄑㄧㄡ","蛀":"ㄓㄨˋ","蛋":"ㄉㄢˋ","蛙":"ㄨㄚ","蜓":"ㄊㄧㄥˊ","蜜":"ㄇㄧˋ","蜻":"ㄑㄧㄥ","蝴":"ㄏㄨˊ","蝶":"ㄉㄧㄝˊ","螞":"ㄇㄚˇ","蟲":"ㄔㄨㄥˊ","蟻":"ㄧˇ","術":"ㄕㄨˋ","衝":"ㄔㄨㄥ","表":"ㄅㄧㄠˇ","袋":"ㄉㄞˋ","被":"ㄅㄟˋ","裝":"ㄓㄨㄤ","裡":"ㄌㄧˇ","複":"ㄈㄨˋ","西":"ㄒㄧ","要":"ㄧㄠˋ","見":"ㄐㄧㄢˋ","視":"ㄕˋ","親":"ㄑㄧㄣ","覺":"ㄐㄩㄝˊ","角":"ㄐㄧㄠˇ","解":"ㄐㄧㄝˇ","言":"ㄧㄢˊ","訂":"ㄉㄧㄥˋ","計":"ㄐㄧˋ","託":"ㄊㄨㄛ","記":"ㄐㄧˋ","訣":"ㄐㄩㄝˊ","註":"ㄓㄨˋ","詞":"ㄘˊ","話":"ㄏㄨㄚˋ","誕":"ㄉㄢˋ","語":"ㄩˇ","說":"ㄕㄨㄛ","課":"ㄎㄜˋ","調":"ㄊㄧㄠˊ","請":"ㄑㄧㄥˇ","試":"ㄕˋ","講":"ㄐㄧㄤˇ","識":"ㄕˋ","警":"ㄐㄧㄥˇ","護":"ㄏㄨˋ","讀":"ㄉㄨˊ","變":"ㄅㄧㄢˋ","讓":"ㄖㄤˋ","讚":"ㄗㄢˋ","豆":"ㄉㄡˋ","豎":"ㄕㄨˋ","豐":"ㄈㄥ","象":"ㄒㄧㄤˋ","貌":"ㄇㄠˋ","貓":"ㄇㄠ","貝":"ㄅㄟˋ","貢":"ㄍㄨㄥˋ","貨":"ㄏㄨㄛˋ","貴":"ㄍㄨㄟˋ","買":"ㄇㄞˇ","費":"ㄈㄟˋ","貼":"ㄊㄧㄝ","賣":"ㄇㄞˋ","購":"ㄍㄡˋ","賽":"ㄙㄞˋ","走":"ㄗㄡˇ","起":"ㄑㄧˇ","超":"ㄔㄠ","足":"ㄗㄨˊ","跑":"ㄆㄠˇ","跟":"ㄍㄣ","路":"ㄌㄨˋ","跳":"ㄊㄧㄠˋ","踏":"ㄊㄚˋ","踢":"ㄊㄧ","踩":"ㄘㄞˇ","身":"ㄕㄣ","躲":"ㄉㄨㄛˇ","車":"ㄔㄜ","軍":"ㄐㄩㄣ","軟":"ㄖㄨㄢˇ","較":"ㄐㄧㄠˋ","輕":"ㄑㄧㄥ","輩":"ㄅㄟˋ","輪":"ㄌㄨㄣˊ","轉":"ㄓㄨㄢˇ","辛":"ㄒㄧㄣ","農":"ㄋㄨㄥˊ","迎":"ㄧㄥˊ","迷":"ㄇㄧˊ","透":"ㄊㄡˋ","逗":"ㄉㄡˋ","這":"ㄓㄜˋ","通":"ㄊㄨㄥ","速":"ㄙㄨˋ","造":"ㄗㄠˋ","連":"ㄌㄧㄢˊ","週":"ㄓㄡ","進":"ㄐㄧㄣˋ","遊":"ㄧㄡˊ","運":"ㄩㄣˋ","遍":"ㄅㄧㄢˋ","過":"ㄍㄨㄛˋ","道":"ㄉㄠˋ","適":"ㄕˋ","選":"ㄒㄩㄢˇ","邁":"ㄇㄞˋ","還":"ㄏㄞˊ","邊":"ㄅㄧㄢ","那":"ㄋㄚˋ","郊":"ㄐㄧㄠ","部":"ㄅㄨˋ","都":"ㄉㄡ","鄉":"ㄒㄧㄤ","酷":"ㄎㄨˋ","醫":"ㄧ","釋":"ㄕˋ","重":"ㄓㄨㄥˋ","金":"ㄐㄧㄣ","鈕":"ㄋㄧㄡˇ","鈴":"ㄌㄧㄥˊ","鉛":"ㄑㄧㄢ","錄":"ㄌㄨˋ","錢":"ㄑㄧㄢˊ","鍋":"ㄍㄨㄛ","鎖":"ㄙㄨㄛˇ","鏟":"ㄔㄢˇ","鑑":"ㄐㄧㄢˋ","鑽":"ㄗㄨㄢ","長":"ㄔㄤˊ","門":"ㄇㄣˊ","閃":"ㄕㄢˇ","開":"ㄎㄞ","間":"ㄐㄧㄢ","闖":"ㄔㄨㄤˇ","關":"ㄍㄨㄢ","防":"ㄈㄤˊ","阿":"ㄚ","院":"ㄩㄢˋ","陣":"ㄓㄣˋ","除":"ㄔㄨˊ","陽":"ㄧㄤˊ","隊":"ㄉㄨㄟˋ","隔":"ㄍㄜˊ","際":"ㄐㄧˋ","隨":"ㄙㄨㄟˊ","險":"ㄒㄧㄢˇ","隻":"ㄓ","雄":"ㄒㄩㄥˊ","集":"ㄐㄧˊ","雙":"ㄕㄨㄤ","雞":"ㄐㄧ","離":"ㄌㄧˊ","難":"ㄋㄢˊ","雨":"ㄩˇ","雪":"ㄒㄩㄝˇ","雲":"ㄩㄣˊ","雷":"ㄌㄟˊ","電":"ㄉㄧㄢˋ","需":"ㄒㄩ","霸":"ㄅㄚˋ","霹":"ㄆㄧ","靂":"ㄌㄧˋ","靈":"ㄌㄧㄥˊ","青":"ㄑㄧㄥ","靛":"ㄉㄧㄢˋ","靜":"ㄐㄧㄥˋ","非":"ㄈㄟ","靠":"ㄎㄠˋ","面":"ㄇㄧㄢˋ","鞋":"ㄒㄧㄝˊ","鞦":"ㄑㄧㄡ","鞭":"ㄅㄧㄢ","音":"ㄧㄣ","響":"ㄒㄧㄤˇ","頂":"ㄉㄧㄥˇ","頭":"ㄊㄡˊ","顆":"ㄎㄜ","題":"ㄊㄧˊ","顏":"ㄧㄢˊ","類":"ㄌㄟˋ","顧":"ㄍㄨˋ","風":"ㄈㄥ","飄":"ㄆㄧㄠ","飛":"ㄈㄟ","食":"ㄕˊ","飯":"ㄈㄢˋ","飽":"ㄅㄠˇ","餅":"ㄅㄧㄥˇ","養":"ㄧㄤˇ","餐":"ㄘㄢ","餓":"ㄜˋ","館":"ㄍㄨㄢˇ","首":"ㄕㄡˇ","香":"ㄒㄧㄤ","馬":"ㄇㄚˇ","騎":"ㄑㄧˊ","驗":"ㄧㄢˋ","體":"ㄊㄧˇ","高":"ㄍㄠ","鬧":"ㄋㄠˋ","魂":"ㄏㄨㄣˊ","魔":"ㄇㄛˊ","魚":"ㄩˊ","鯨":"ㄐㄧㄥ","鳥":"ㄋㄧㄠˇ","鴉":"ㄧㄚ","麗":"ㄌㄧˋ","麼":"ㄇㄜ˙","黃":"ㄏㄨㄤˊ","黏":"ㄋㄧㄢˊ","黑":"ㄏㄟ","點":"ㄉㄧㄢˇ","鼓":"ㄍㄨˇ","鼠":"ㄕㄨˇ","齒":"ㄔˇ","龍":"ㄌㄨㄥˊ","龜":"ㄍㄨㄟ"},"STROKE_QUESTIONS":[{"id":"s1","base":"日","op":"加一筆","target":"目","zhuyin":"ㄇㄨˋ","emoji":"👀","word":"目光","riddle":"長[ㄓㄤˇ]在臉上，幫我們看遍世界的好夥伴，是什麼字？","hint":"□光、題□","explain":"「日」裡面多加一橫，就變成看東西的「目」囉！","options":["目","白","田","旦"]},{"id":"s2","base":"日","op":"加一筆","target":"白","zhuyin":"ㄅㄞˊ","emoji":"☁️","word":"白色","riddle":"像雪花、牛奶和天上雲朵一樣的顏色，是什麼字？","hint":"□雲、□雪","explain":"「日」頭頂加一撇，就變成雪花顏色的「白」囉！","options":["白","目","甲","申"]},{"id":"s3","base":"日","op":"加一筆","target":"旦","zhuyin":"ㄉㄢˋ","emoji":"🌅","word":"元旦","riddle":"太陽從地平線剛剛升起來的早晨，是什麼字？","hint":"元□、一□","explain":"「日」的下面加一橫當作地平線，就是太陽升起的「旦」！","options":["旦","目","由","白"]},{"id":"s4","base":"日","op":"加一筆","target":"由","zhuyin":"ㄧㄡˊ","emoji":"🧭","word":"理由","riddle":"為什麼會這樣呢？我們常常要說出一個原因，是什麼字？","hint":"理□、自□","explain":"「日」中間往上穿出一豎，就是「由」！","options":["由","甲","申","田"]},{"id":"s5","base":"日","op":"加一筆","target":"甲","zhuyin":"ㄐㄧㄚˇ","emoji":"🐢","word":"盔甲","riddle":"烏龜背上硬硬的殼，還有手指頭前面硬硬的片片，是什麼字？","hint":"指□、穿山□","explain":"「日」中間往下穿出一豎，就是「甲」！","options":["甲","由","旦","白"]},{"id":"s6","base":"日","op":"加一筆","target":"田","zhuyin":"ㄊㄧㄢˊ","emoji":"🌾","word":"農田","riddle":"農夫伯伯種[ㄓㄨㄥˋ]稻子、種[ㄓㄨㄥˋ]蔬菜的一塊塊土地，是什麼字？","hint":"農□、種[ㄓㄨㄥˋ]□","explain":"「日」中間加一豎變成四格，就像農夫種[ㄓㄨㄥˋ]菜的「田」！","options":["田","由","甲","目"]},{"id":"s7","base":"目","op":"加一筆","target":"自","zhuyin":"ㄗˋ","emoji":"🙋","word":"自己","riddle":"不用別人幫忙，靠我一個人就能完成，是什麼字？","hint":"□己、□由","explain":"「目」頭頂多加一撇，就變成「自」己的自囉！","options":["自","白","百","具"]},{"id":"s8","base":"白","op":"加一筆","target":"百","zhuyin":"ㄅㄞˇ","emoji":"💯","word":"一百","riddle":"考卷全部都答對，老師會給你這個超厲害的分數，是什麼字？","hint":"一□分、□貨","explain":"「白」上面多戴一頂橫帽子，就變成一百分的「百」！","options":["百","自","目","千"]},{"id":"s9","base":"人","op":"加一筆","target":"大","zhuyin":"ㄉㄚˋ","emoji":"🐘","word":"大象","riddle":"鯨魚和象群的身體都超級巨無霸，跟「小」相反，是什麼字？","hint":"□象、長[ㄓㄤˇ]□","explain":"「人」張開雙手多加一橫，就變成「大」囉！","options":["大","天","夫","太"]},{"id":"s10","base":"大","op":"加一筆","target":"天","zhuyin":"ㄊㄧㄢ","emoji":"🌤️","word":"天空","riddle":"抬頭往上看，藍藍的、有太陽和白雲的地方，是什麼字？","hint":"□空、今□","explain":"「大」的頭頂多加一橫，就是高高的「天」！","options":["天","太","犬","夫"]},{"id":"s11","base":"大","op":"加一筆","target":"太","zhuyin":"ㄊㄞˋ","emoji":"☀️","word":"太陽","riddle":"白天掛在空中發光發熱的大火球，名字裡第一個字是什麼？","hint":"□陽、□空","explain":"「大」的下面多加一點，就變成「太」陽的太！","options":["太","犬","天","夫"]},{"id":"s12","base":"大","op":"加一筆","target":"犬","zhuyin":"ㄑㄩㄢˇ","emoji":"🐶","word":"小犬","riddle":"會汪汪叫、愛搖尾巴看門的忠心動物，古時候怎麼稱呼牠？","hint":"警□、導盲□","explain":"「大」的右上角多加一點，就是代表小狗的「犬」！","options":["犬","太","天","尤"]},{"id":"s13","base":"大","op":"加一筆","target":"夫","zhuyin":"ㄈㄨ","emoji":"🧑‍🌾","word":"農夫","riddle":"幫忙種[ㄓㄨㄥˋ]稻子、或是做苦力的辛苦大人，稱呼裡常有哪個字？","hint":"農□、功□","explain":"「大」上面多加一橫而且中間往上衝出去，就是「夫」！","options":["夫","天","太","失"]},{"id":"s14","base":"木","op":"加一筆","target":"本","zhuyin":"ㄅㄣˇ","emoji":"📖","word":"課本","riddle":"上課要翻開來讀的書，或是寫字畫畫的簿子，是什麼字？","hint":"課□、繪□","explain":"「木」的樹根處加一短橫，就變成課本的「本」！","options":["本","末","禾","米"]},{"id":"s15","base":"木","op":"加一筆","target":"禾","zhuyin":"ㄏㄜˊ","emoji":"🌾","word":"禾苗","riddle":"長[ㄓㄤˇ]在稻田裡、低頭垂下來的綠色小稻穗，是什麼字？","hint":"□苗、綠油油的□","explain":"「木」的頭頂加一短撇，就像彎腰的稻穗「禾」！","options":["禾","本","末","未"]},{"id":"s16","base":"木","op":"加一筆","target":"末","zhuyin":"ㄇㄛˋ","emoji":"🏁","word":"週末","riddle":"每個禮拜最後兩天放假的日子，叫做週什麼？","hint":"週□、期□考","explain":"「木」的樹梢多加一長橫，就是代表尾端的「末」！","options":["末","本","禾","休"]},{"id":"s17","base":"王","op":"加一筆","target":"玉","zhuyin":"ㄩˋ","emoji":"🌽","word":"玉米","riddle":"黃澄澄、一顆顆甜甜的，啃起來超好吃的農作物，名字第一個字是什麼？","hint":"□米、寶□","explain":"「王」的右下角多加一點，就變成珍貴的「玉」！","options":["玉","主","土","五"]},{"id":"s18","base":"王","op":"加一筆","target":"主","zhuyin":"ㄓㄨˇ","emoji":"👑","word":"公主","riddle":"童話故事裡住在城堡的女孩，叫做公什麼？","hint":"公□、□角[ㄐㄩㄝˊ]","explain":"「王」的頭頂多加一點，就變成公主的「主」！","options":["主","玉","生","全"]},{"id":"s19","base":"口","op":"加一筆","target":"中","zhuyin":"ㄓㄨㄥ","emoji":"🎯","word":"中間","riddle":"不偏左也不偏右，剛好在正核心的位置，是什麼字？","hint":"□間、□午","explain":"「口」從正上方穿過一長豎，就變成「中」！","options":["中","日","古","田"]},{"id":"s20","base":"十","op":"加一筆","target":"土","zhuyin":"ㄊㄨˇ","emoji":"🌱","word":"泥土","riddle":"小花和小樹把根埋進去、蚯蚓最愛鑽來鑽去的地板，是什麼字？","hint":"泥□、黏□","explain":"「十」的下面加一長橫，就變成種[ㄓㄨㄥˋ]花的「土」！","options":["土","干","千","士"]},{"id":"s21","base":"十","op":"加一筆","target":"千","zhuyin":"ㄑㄧㄢ","emoji":"🔢","word":"一千","riddle":"十個一百合起來，是一個超大的數字，是什麼字？","hint":"一□、盪鞦□","explain":"「十」的頭頂加一撇，就變成數字「千」！","options":["千","土","干","午"]},{"id":"s22","base":"了","op":"加一筆","target":"子","zhuyin":"ㄗˇ","emoji":"👶","word":"孩子","riddle":"爸爸媽媽最疼愛的小寶貝，叫做孩什麼？","hint":"孩□、王□","explain":"「了」中間加一橫，就像張開雙手的小寶寶「子[ㄗˇ]」！","options":["子","予","女","手"]},{"id":"s23","base":"自","op":"減一筆","target":"目","zhuyin":"ㄇㄨˋ","emoji":"👁️","word":"題目","riddle":"少掉頭上那一撇，就變成我們臉上眨呀眨的靈魂之窗，是什麼字？","hint":"□光、節□","explain":"把「自」頭頂那一撇拿掉，就變回「目」囉！","options":["目","白","日","口"]},{"id":"s24","base":"百","op":"減一筆","target":"白","zhuyin":"ㄅㄞˊ","emoji":"🥛","word":"白雪","riddle":"拿掉頭頂的橫帽子，變成牛奶和棉花糖的顏色，是什麼字？","hint":"□兔、□天","explain":"「百」拿掉最上面那一橫，就變回「白」！","options":["白","自","目","日"]},{"id":"s25","base":"玉","op":"減一筆","target":"王","zhuyin":"ㄨㄤˊ","emoji":"🤴","word":"國王","riddle":"拿掉右下角的小寶石，變成戴皇冠統治國家的人，是什麼字？","hint":"國□、□子","explain":"「玉」拿掉右下角那一點，就變回「王」囉！","options":["王","土","干","工"]},{"id":"s26","base":"王","op":"減一筆","target":"土","zhuyin":"ㄊㄨˇ","emoji":"🪴","word":"土地","riddle":"拿掉最上面那一橫，變成種[ㄓㄨㄥˋ]蔬菜和蓋房子的大地，是什麼字？","hint":"□地、泥□","explain":"「王」拿掉最上面一橫，就變成「土」囉！","options":["土","工","干","十"]},{"id":"s27","base":"王","op":"減一筆","target":"工","zhuyin":"ㄍㄨㄥ","emoji":"🔨","word":"工人","riddle":"拿掉中間那一橫，變成每天辛苦上班做事的字，是什麼字？","hint":"□作、美□","explain":"「王」拿掉中間那一橫，就變成「工」囉！","options":["工","土","干","三"]},{"id":"s28","base":"天","op":"減一筆","target":"大","zhuyin":"ㄉㄚˋ","emoji":"🦖","word":"大人","riddle":"拿掉最上面那條橫線，變成跟「小」完全相反的字，是什麼字？","hint":"□海、長[ㄓㄤˇ]□","explain":"「天」拿掉最上面那一橫，就變回「大」！","options":["大","人","太","夫"]},{"id":"s29","base":"本","op":"減一筆","target":"木","zhuyin":"ㄇㄨˋ","emoji":"🪵","word":"積木","riddle":"拿掉最下面那短短一橫，變成大樹砍下來可以做桌椅的材料，是什麼字？","hint":"積□、樹□","explain":"「本」拿掉下面那短橫，就變回「木」！","options":["木","禾","大","十"]},{"id":"s30","base":"目","op":"減一筆","target":"日","zhuyin":"ㄖˋ","emoji":"🌞","word":"生日","riddle":"少掉裡面的一橫，變成白天照亮大地、暖呼呼的太陽，古人用哪個字代表？","hint":"生□、假[ㄐㄧㄚˋ]□","explain":"「目」中間少一橫，就變回太陽的「日」！","options":["日","口","月","田"]},{"id":"s31","base":"用","op":"減一筆","target":"月","zhuyin":"ㄩㄝˋ","emoji":"🌙","word":"月亮","riddle":"抽掉正中間那根直直的柱子，變成晚上高掛空中的彎彎玉盤，是什麼字？","hint":"□亮、□餅","explain":"「用」拿掉中間那一豎，就變成「月」亮囉！","options":["月","日","目","同"]},{"id":"s32","base":"生","op":"減一筆","target":"牛","zhuyin":"ㄋㄧㄡˊ","emoji":"🐄","word":"小牛","riddle":"拿掉最下面那一長橫，變成在草地上吃草、會哞哞叫的動物，是什麼字？","hint":"□奶、水□","explain":"「生」拿掉底下的長橫，就變成哞哞叫的「牛」囉！","options":["牛","午","千","土"]},{"id":"s33","base":"必","op":"減一筆","target":"心","zhuyin":"ㄒㄧㄣ","emoji":"❤️","word":"開心","riddle":"把中間斜斜的那一大撇抽走，變成在胸口撲通撲通跳的地方，是什麼字？","hint":"開□、愛□","explain":"「必」拿掉中間那一長撇，就變回「心」囉！","options":["心","小","少","火"]},{"id":"s34","base":"少","op":"減一筆","target":"小","zhuyin":"ㄒㄧㄠˇ","emoji":"🐣","word":"小鳥","riddle":"拿掉下面那一長撇，變成迷你又可愛的意思，是什麼字？","hint":"□狗、□朋友","explain":"「少」拿掉下面長長的一撇，就變回「小」！","options":["小","水","心","木"]},{"id":"s35","base":"大","op":"減一筆","target":"人","zhuyin":"ㄖㄣˊ","emoji":"🧍","word":"大人","riddle":"拿掉中間那一橫，變成用兩條腿直立走路的我們，是什麼字？","hint":"□類、好□","explain":"「大」拿掉橫著[ㄓㄜ˙]的那一筆，就變回兩條腿站立的「人」！","options":["人","八","入","力"]},{"id":"s36","base":"太","op":"動一筆","target":"犬","zhuyin":"ㄑㄩㄢˇ","emoji":"🐕","word":"警犬","riddle":"把下面那一點搬到右上角，變成會看[ㄎㄢ]家又聰明的狗狗，是什麼字？","hint":"警□、獵□","explain":"「太」下面的點飛到右上角，就變成「犬」囉！","options":["犬","天","夫","尤"]},{"id":"s37","base":"玉","op":"動一筆","target":"主","zhuyin":"ㄓㄨˇ","emoji":"🏠","word":"主人","riddle":"把右下角那一點搬到最頭頂，變成照顧寵物的那個人，是什麼字？","hint":"□人、公□","explain":"「玉」的點跳到最頭頂上，就變成「主」！","options":["主","王","土","生"]},{"id":"s38","base":"本","op":"動一筆","target":"禾","zhuyin":"ㄏㄜˊ","emoji":"🌾","word":"禾苗","riddle":"把下面短橫搬到最上面變成一撇，變成田裡金黃色的植物，是什麼字？","hint":"□苗、□本科","explain":"「本」底下的短橫跳到頭頂變一撇，就變成「禾」！","options":["禾","末","米","未"]},{"id":"s39","base":"由","op":"動一筆","target":"甲","zhuyin":"ㄐㄧㄚˇ","emoji":"🪲","word":"甲蟲","riddle":"把上面伸出的頭往下拉到底部，變成硬殼昆蟲名字裡的第一個字，是什麼字？","hint":"□蟲、指□","explain":"「由」的直豎改成往下伸出，就變成「甲」！","options":["甲","田","申","旦"]},{"id":"s40","base":"天","op":"動一筆","target":"夫","zhuyin":"ㄈㄨ","emoji":"👨‍🔧","word":"工夫","riddle":"把中間那一撇往上頂穿過天花板，變成農人稱呼裡的字，是什麼字？","hint":"農□、大□","explain":"「天」中間往上頂出去，就變成「夫」囉！","options":["夫","太","犬","失"]},{"id":"s41","base":"土","op":"動一筆","target":"士","zhuyin":"ㄕˋ","emoji":"🩺","word":"護士","riddle":"把長橫和短橫上下交換，變成醫院裡溫柔照顧病人的阿姨，是什麼字？","hint":"護□、博□","explain":"「土」是上短下長[ㄔㄤˊ]，換成上長[ㄔㄤˊ]下短就變成「士」！","options":["士","干","工","王"]},{"id":"s42","base":"目","op":"動一筆","target":"田","zhuyin":"ㄊㄧㄢˊ","emoji":"🚜","word":"稻田","riddle":"把裡面其中一橫轉[ㄓㄨㄢˇ]個彎站直，變成種[ㄓㄨㄥˋ]稻米的一格格土地，是什麼字？","hint":"稻□、農□","explain":"「目」裡的一橫站直變成豎，就變成「田」囉！","options":["田","由","甲","白"]},{"id":"s43","base":"干","op":"動一筆","target":"土","zhuyin":"ㄊㄨˇ","emoji":"🌍","word":"泥土","riddle":"把長[ㄔㄤˊ]長[ㄔㄤˊ]的那一橫移到最底下，變成地球表面種[ㄓㄨㄥˋ]樹的地方，是什麼字？","hint":"泥□、□豆","explain":"「干」上面的長[ㄔㄤˊ]橫移到下面，就變成「土」！","options":["土","士","工","王"]},{"id":"s44","base":"末","op":"動一筆","target":"未","zhuyin":"ㄨㄟˋ","emoji":"🚀","word":"未來","riddle":"把上長[ㄔㄤˊ]下短的兩條橫線交換，變成還沒到來的明天以後，是什麼字？","hint":"□來、從□","explain":"「末」是上長[ㄔㄤˊ]下短，換成上短下長[ㄔㄤˊ]就變成「未」來的未！","options":["未","本","禾","木"]},{"id":"s45","base":"太","op":"動一筆","target":"天","zhuyin":"ㄊㄧㄢ","emoji":"🌈","word":"藍天","riddle":"把下面那一點拉長[ㄔㄤˊ]搬到頭頂，變成小鳥飛翔、彩虹出現的地方，是什麼字？","hint":"藍□、明□","explain":"「太」底下的點搬到最上面拉長[ㄔㄤˊ]變一橫，就變成「天」囉！","options":["天","犬","夫","大"]}],"RADICAL_MISSIONS":[{"id":"r1","root":"包","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"泡","zhuyin":"ㄆㄠˋ","emoji":"🫧","word":"泡泡","riddle":"洗澡或玩肥皂時，吹出來亮晶晶、一戳就破的透明圓球，要加哪個部首？","hint":"吹□□、□茶","options":["氵","⻊","扌","火"]},{"id":"r2","root":"包","radical":"⻊","radName":"足部","radMeaning":"跟腳有關","target":"跑","zhuyin":"ㄆㄠˇ","emoji":"🏃","word":"跑步","riddle":"運動會上哨聲一響，大家在操場上飛快衝向終點，要加哪個部首？","hint":"□步、賽□","options":["⻊","氵","扌","口"]},{"id":"r3","root":"包","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"抱","zhuyin":"ㄅㄠˋ","emoji":"🤗","word":"擁抱","riddle":"想念爸爸媽媽時，張開雙臂緊緊摟住對方，要加哪個部首？","hint":"擁□、□緊","options":["扌","氵","⻊","火"]},{"id":"r4","root":"包","radical":"火","radName":"火部","radMeaning":"跟火有關","target":"炮","zhuyin":"ㄆㄠˋ","emoji":"🧨","word":"鞭炮","riddle":"過年時點燃引線，會發出霹靂啪啦巨響的慶祝用品，要加哪個部首？","hint":"鞭□、大□","options":["火","氵","扌","⻊"]},{"id":"r5","root":"包","radical":"飠","radName":"食部","radMeaning":"跟吃東西有關","target":"飽","zhuyin":"ㄅㄠˇ","emoji":"😋","word":"吃飽","riddle":"享用完豐盛大餐後，肚子圓滾滾好滿足，一點都不餓了，要加哪個部首？","hint":"吃□、溫□","options":["飠","氵","扌","口"]},{"id":"r6","root":"青","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"清","zhuyin":"ㄑㄧㄥ","emoji":"💧","word":"清水","riddle":"小溪乾淨透明得連底下的小石頭都看得一乾二淨，要加哪個部首？","hint":"□涼、□潔","options":["氵","日","忄","訁"]},{"id":"r7","root":"青","radical":"日","radName":"日部","radMeaning":"跟太陽有關","target":"晴","zhuyin":"ㄑㄧㄥˊ","emoji":"☀️","word":"晴天","riddle":"烏雲通通散開，天空藍藍亮亮適合去郊遊的好天氣，要加哪個部首？","hint":"□天、放□","options":["日","氵","目","虫"]},{"id":"r8","root":"青","radical":"忄","radName":"心部","radMeaning":"跟心情有關","target":"情","zhuyin":"ㄑㄧㄥˊ","emoji":"❤️","word":"心情","riddle":"有時候快樂大笑，有時候難過生氣，這些內在的感受要加哪個部首？","hint":"心□、事□","options":["忄","日","訁","氵"]},{"id":"r9","root":"青","radical":"訁","radName":"言部","radMeaning":"跟說話有關","target":"請","zhuyin":"ㄑㄧㄥˇ","emoji":"🙏","word":"請問","riddle":"向別人借東西或拜託幫忙時，最有禮貌的開頭字，要加哪個部首？","hint":"□問、□坐","options":["訁","忄","氵","目"]},{"id":"r10","root":"青","radical":"虫","radName":"蟲部","radMeaning":"跟昆蟲有關","target":"蜻","zhuyin":"ㄑㄧㄥ","emoji":"🪰","word":"蜻蜓","riddle":"池塘上方有一雙透明翅膀、長[ㄔㄤˊ]長[ㄔㄤˊ]尾巴的小飛俠，名字第一個字要加哪個部首？","hint":"□蜓、□蜓點水","options":["虫","日","目","氵"]},{"id":"r11","root":"也","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"池","zhuyin":"ㄔˊ","emoji":"🏞️","word":"池塘","riddle":"公園裡荷花盛開、小青蛙和烏龜最愛游泳的地方，要加哪個部首？","hint":"□塘、泳□","options":["氵","土","女","亻"]},{"id":"r12","root":"也","radical":"土","radName":"土部","radMeaning":"跟土地有關","target":"地","zhuyin":"ㄉㄧˋ","emoji":"🌍","word":"地球","riddle":"我們腳下踩著[ㄓㄜ˙]的大草原和馬路，也是藍色星球名字的第一個字，要加哪個部首？","hint":"□球、□板","options":["土","氵","女","亻"]},{"id":"r13","root":"也","radical":"女","radName":"女部","radMeaning":"跟女生有關","target":"她","zhuyin":"ㄊㄚ","emoji":"👧","word":"她們","riddle":"指著[ㄓㄜ˙]隔壁那個綁馬尾的小姊姊，介紹這位同學時要加哪個部首？","hint":"□們、□的書","options":["女","亻","土","氵"]},{"id":"r14","root":"也","radical":"亻","radName":"人部","radMeaning":"跟人有關","target":"他","zhuyin":"ㄊㄚ","emoji":"👦","word":"他們","riddle":"指著[ㄓㄜ˙]對面那個正在踢足球的小男生，要加哪個部首？","hint":"□們、其□","options":["亻","女","土","氵"]},{"id":"r15","root":"馬","radical":"女","radName":"女部","radMeaning":"跟女生有關","target":"媽","zhuyin":"ㄇㄚ","emoji":"👩","word":"媽媽","riddle":"懷胎十月生下我們、每天溫柔照顧我們的家人，要加哪個部首？","hint":"□□、姑□","options":["女","口","虫","石"]},{"id":"r16","root":"馬","radical":"口","radName":"口部","radMeaning":"跟嘴巴說話有關","target":"嗎","zhuyin":"ㄇㄚ˙","emoji":"❓","word":"好嗎","riddle":"想問朋友「可以一起玩」的時候，句子最後面加哪個部首變成疑問？","hint":"好□、是□","options":["口","女","虫","石"]},{"id":"r17","root":"馬","radical":"虫","radName":"蟲部","radMeaning":"跟昆蟲有關","target":"螞","zhuyin":"ㄇㄚˇ","emoji":"🐜","word":"螞蟻","riddle":"排成一長[ㄔㄤˊ]條隊伍，合力搬運餅乾屑的勤勞小傢伙，第一個字要加哪個部首？","hint":"□蟻、黑□蟻","options":["虫","口","女","石"]},{"id":"r18","root":"馬","radical":"石","radName":"石部","radMeaning":"跟石頭有關","target":"碼","zhuyin":"ㄇㄚˇ","emoji":"⚓","word":"碼頭","riddle":"大輪船靠岸停泊的地方，也是數字編號常用的字，要加哪個部首？","hint":"□頭、號□","options":["石","虫","口","女"]},{"id":"r19","root":"少","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"沙","zhuyin":"ㄕㄚ","emoji":"🏖️","word":"沙灘","riddle":"去海邊玩的時候，細細軟軟可以堆城堡的顆粒，要加哪個部首？","hint":"□灘、□堡","options":["氵","火","扌","口"]},{"id":"r20","root":"少","radical":"火","radName":"火部","radMeaning":"跟火與烹調有關","target":"炒","zhuyin":"ㄔㄠˇ","emoji":"🍳","word":"炒飯","riddle":"廚師拿著[ㄓㄜ˙]鍋鏟，把白飯、雞蛋和蔥花在熱鍋裡翻動變香噴噴，要加哪個部首？","hint":"□飯、□青菜","options":["火","氵","扌","口"]},{"id":"r21","root":"少","radical":"口","radName":"口部","radMeaning":"跟嘴巴聲音有關","target":"吵","zhuyin":"ㄔㄠˇ","emoji":"📢","word":"吵鬧","riddle":"圖書館裡要安靜，如果大家大喊大叫太喧鬧，要加哪個部首？","hint":"□鬧、□架","options":["口","火","氵","扌"]},{"id":"r22","root":"少","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"抄","zhuyin":"ㄔㄠ","emoji":"✍️","word":"抄寫","riddle":"拿著[ㄓㄜ˙]鉛筆照著[ㄓㄜ˙]黑板上的聯絡簿一字不漏記下來，要加哪個部首？","hint":"□寫、□聯絡簿","options":["扌","口","火","女"]},{"id":"r23","root":"少","radical":"女","radName":"女部","radMeaning":"跟美好有關","target":"妙","zhuyin":"ㄇㄧㄠˋ","emoji":"✨","word":"奇妙","riddle":"魔術表演太神奇、主意太厲害了，讓人忍不住讚嘆真神奇，要加哪個部首？","hint":"奇□、美□","options":["女","扌","口","氵"]},{"id":"r24","root":"白","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"拍","zhuyin":"ㄆㄞ","emoji":"👏","word":"拍手","riddle":"看完精彩表演，兩掌互相擊打發出啪啪聲鼓勵，要加哪個部首？","hint":"□手、□球","options":["扌","忄","木","亻"]},{"id":"r25","root":"白","radical":"忄","radName":"心部","radMeaning":"跟心情有關","target":"怕","zhuyin":"ㄆㄚˋ","emoji":"😨","word":"害怕","riddle":"半夜打雷停電，躲在棉被裡發抖、膽子變小的感覺，要加哪個部首？","hint":"害□、可□","options":["忄","扌","木","亻"]},{"id":"r26","root":"白","radical":"木","radName":"木部","radMeaning":"跟樹木有關","target":"柏","zhuyin":"ㄅㄛˊ","emoji":"🌲","word":"柏樹","riddle":"高山上四季常青、高大筆直的長[ㄔㄤˊ]青植物，要加哪個部首？","hint":"松□、□油路","options":["木","扌","忄","亻"]},{"id":"r27","root":"白","radical":"亻","radName":"人部","radMeaning":"跟人有關","target":"伯","zhuyin":"ㄅㄛˊ","emoji":"👨","word":"伯伯","riddle":"爸爸的哥哥，過年見到要笑咪咪向他拜年，要加哪個部首？","hint":"□□、大□","options":["亻","木","忄","扌"]},{"id":"r28","root":"兆","radical":"⻊","radName":"足部","radMeaning":"跟腳有關","target":"跳","zhuyin":"ㄊㄧㄠˋ","emoji":"🦘","word":"跳繩","riddle":"袋鼠和小青蛙最擅長[ㄔㄤˊ]，用力往空中彈起來的動作，要加哪個部首？","hint":"□繩、□高","options":["⻊","木","扌","氵"]},{"id":"r29","root":"兆","radical":"木","radName":"木部","radMeaning":"跟植物果樹有關","target":"桃","zhuyin":"ㄊㄠˊ","emoji":"🍑","word":"桃子","riddle":"孫悟空最愛吃、粉紅毛茸茸又香甜多汁的水果，要加哪個部首？","hint":"水蜜□、□花","options":["木","⻊","扌","火"]},{"id":"r30","root":"兆","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"挑","zhuyin":"ㄊㄧㄠ","emoji":"🛒","word":"挑選","riddle":"在玩具店裡左看右看，仔細選出最喜歡的那一個，要加哪個部首？","hint":"□選、□食","options":["扌","木","⻊","口"]},{"id":"r31","root":"主","radical":"亻","radName":"人部","radMeaning":"跟人有關","target":"住","zhuyin":"ㄓㄨˋ","emoji":"🏠","word":"住在","riddle":"每個家庭都有溫暖的家，我們每天生活待在裡面，要加哪個部首？","hint":"□家、居□","options":["亻","木","虫","氵"]},{"id":"r32","root":"主","radical":"木","radName":"木部","radMeaning":"跟木頭建築有關","target":"柱","zhuyin":"ㄓㄨˋ","emoji":"🏛️","word":"柱子","riddle":"廟宇和大廳裡直挺挺站著[ㄓㄜ˙]，幫忙撐起屋頂的粗大支架，要加哪個部首？","hint":"□子、頂梁□","options":["木","亻","虫","氵"]},{"id":"r33","root":"主","radical":"虫","radName":"蟲部","radMeaning":"跟昆蟲有關","target":"蛀","zhuyin":"ㄓㄨˋ","emoji":"🦷","word":"蛀牙","riddle":"吃完糖果不刷牙，牙齒被咬出黑黑的小洞痛痛的，要加哪個部首？","hint":"□牙、□蟲","options":["虫","木","亻","口"]},{"id":"r34","root":"主","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"注","zhuyin":"ㄓㄨˋ","emoji":"👀","word":"注意","riddle":"過馬路一定要集中精神看紅綠燈，還有我們學的「□音符號」，要加哪個部首？","hint":"□意、□音","options":["氵","亻","木","虫"]},{"id":"r35","root":"皮","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"波","zhuyin":"ㄅㄛ","emoji":"🌊","word":"波浪","riddle":"大海被微風吹過，表面一圈圈上下起伏的紋路，要加哪個部首？","hint":"□浪、微□爐","options":["氵","土","石","扌"]},{"id":"r36","root":"皮","radical":"土","radName":"土部","radMeaning":"跟土地斜坡有關","target":"坡","zhuyin":"ㄆㄛ","emoji":"⛰️","word":"山坡","riddle":"騎腳踏車往上騎會喘呼呼、往下溜會超快的斜斜路面，要加哪個部首？","hint":"山□、斜□","options":["土","氵","石","扌"]},{"id":"r37","root":"皮","radical":"石","radName":"石部","radMeaning":"跟石頭堅硬物有關","target":"破","zhuyin":"ㄆㄛˋ","emoji":"💥","word":"打破","riddle":"玻璃杯不小心掉到地上碎成好幾片，氣球爆開也用這個字，要加哪個部首？","hint":"打□、□洞","options":["石","土","氵","扌"]},{"id":"r38","root":"皮","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"披","zhuyin":"ㄆㄧ","emoji":"🦸","word":"披風","riddle":"超級英雄背後飄呀飄的帥氣斗篷，把外套搭在肩膀上，要加哪個部首？","hint":"□風、□薩","options":["扌","石","土","氵"]},{"id":"r39","root":"工","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"江","zhuyin":"ㄐㄧㄤ","emoji":"🏞️","word":"大江","riddle":"比小溪還要寬廣好幾倍、奔流到大海裡的巨大河流，要加哪個部首？","hint":"長[ㄔㄤˊ]□、大□","options":["氵","虫","扌","糹"]},{"id":"r40","root":"工","radical":"虫","radName":"蟲部","radMeaning":"跟昆蟲有關","target":"虹","zhuyin":"ㄏㄨㄥˊ","emoji":"🌈","word":"彩虹","riddle":"下完午後雷陣雨，天空出現紅橙黃綠藍靛紫的七彩拱橋，要加哪個部首？","hint":"彩□、□橋","options":["虫","氵","糹","日"]},{"id":"r41","root":"工","radical":"糹","radName":"糸部","radMeaning":"跟絲線顏色有關","target":"紅","zhuyin":"ㄏㄨㄥˊ","emoji":"🍎","word":"紅色","riddle":"蘋果、草莓、消防車和過年發的壓歲錢袋子都是這個顏色，要加哪個部首？","hint":"□色、□包","options":["糹","氵","虫","火"]},{"id":"r42","root":"可","radical":"氵","radName":"水部","radMeaning":"跟水有關","target":"河","zhuyin":"ㄏㄜˊ","emoji":"🛶","word":"小河","riddle":"彎彎曲曲穿過城市和鄉村，小魚在裡面游來游去的長[ㄔㄤˊ]條溪流，要加哪個部首？","hint":"小□、□馬","options":["氵","口","亻","木"]},{"id":"r43","root":"可","radical":"口","radName":"口部","radMeaning":"跟嘴巴聲音有關","target":"呵","zhuyin":"ㄏㄜ","emoji":"😄","word":"呵呵笑","riddle":"冬天對著[ㄓㄜ˙]冷冰冰的掌心吹暖氣，或是開懷笑出聲，要加哪個部首？","hint":"□□笑、□護","options":["口","氵","亻","木"]},{"id":"r44","root":"可","radical":"亻","radName":"人部","radMeaning":"跟人有關","target":"何","zhuyin":"ㄏㄜˊ","emoji":"❓","word":"如何","riddle":"古時候用來問「為什麼」、「怎麼樣」的字，也是一個常見姓氏，要加哪個部首？","hint":"如□、為[ㄨㄟˋ]□","options":["亻","口","氵","木"]},{"id":"r45","root":"丁","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"打","zhuyin":"ㄉㄚˇ","emoji":"⚾","word":"打球","riddle":"拿球棒揮擊棒球、或是敲開門鈴與傘面的動作，要加哪個部首？","hint":"□球、□開","options":["扌","口","目","釒"]},{"id":"r46","root":"丁","radical":"口","radName":"口部","radMeaning":"跟嘴巴聲音有關","target":"叮","zhuyin":"ㄉㄧㄥ","emoji":"🔔","word":"叮咚","riddle":"蚊子偷偷飛來咬一下，還有按下家門電鈴響起的清脆聲音，要加哪個部首？","hint":"□咚、□咬","options":["口","扌","目","釒"]},{"id":"r47","root":"丁","radical":"目","radName":"目部","radMeaning":"跟眼睛有關","target":"盯","zhuyin":"ㄉㄧㄥ","emoji":"👀","word":"盯著看","riddle":"小貓一動也不動、專心凝視著[ㄓㄜ˙]逗貓棒的模樣，要加哪個部首？","hint":"□著[ㄓㄜ˙]看、緊□","options":["目","口","扌","釒"]},{"id":"r48","root":"巴","radical":"扌","radName":"手部","radMeaning":"跟手有關","target":"把","zhuyin":"ㄅㄚˇ","emoji":"✊","word":"把手","riddle":"腳踏車龍頭握住的地方、或是雨傘的握柄，要加哪個部首？","hint":"□手、一□傘","options":["扌","口","木","氵"]},{"id":"r49","root":"古","radical":"木","radName":"木部","radMeaning":"跟樹木有關","target":"枯","zhuyin":"ㄎㄨ","emoji":"🍂","word":"枯葉","riddle":"秋天到了，失去養分[ㄈㄣˋ]變黃變脆、飄落在地上的葉子，要加哪個部首？","hint":"□葉、□萎","options":["木","女","口","亻"]},{"id":"r50","root":"古","radical":"女","radName":"女部","radMeaning":"跟女生有關","target":"姑","zhuyin":"ㄍㄨ","emoji":"👩","word":"姑姑","riddle":"爸爸的姊姊或妹妹，每次見面都會笑著[ㄓㄜ˙]發糖果的長[ㄓㄤˇ]輩，要加哪個部首？","hint":"□□、□丈","options":["女","木","口","亻"]}],"IMPOSTOR_PAIRS":[{"id":"i1","normal":"太","normalZy":"ㄊㄞˋ","impostor":"犬","impostorZy":"ㄑㄩㄢˇ","tip":"「太」的點在下面，「犬」的點在右上角像狗狗的耳朵！"},{"id":"i2","normal":"土","normalZy":"ㄊㄨˇ","impostor":"士","impostorZy":"ㄕˋ","tip":"「土」是上短下長[ㄔㄤˊ]像大地，「士」是上長[ㄔㄤˊ]下短像寬肩膀的勇士！"},{"id":"i3","normal":"木","normalZy":"ㄇㄨˋ","impostor":"禾","impostorZy":"ㄏㄜˊ","tip":"「禾」的頭頂多了一撇，就像低頭的稻穗喔！"},{"id":"i4","normal":"晴","normalZy":"ㄑㄧㄥˊ","impostor":"睛","impostorZy":"ㄐㄧㄥ","tip":"「晴」左邊是日（太陽），「睛」左邊是目（眼睛）！"},{"id":"i5","normal":"泡","normalZy":"ㄆㄠˋ","impostor":"跑","impostorZy":"ㄆㄠˇ","tip":"「泡」左邊是水部，「跑」左邊是足部要動動腳！"},{"id":"i6","normal":"白","normalZy":"ㄅㄞˊ","impostor":"自","impostorZy":"ㄗˋ","tip":"「白」裡面只有一橫，「自」裡面有兩橫像「目」戴帽子！"},{"id":"i7","normal":"王","normalZy":"ㄨㄤˊ","impostor":"玉","impostorZy":"ㄩˋ","tip":"「玉」的右下角偷偷藏著[ㄓㄜ˙]一顆小寶石點！"},{"id":"i8","normal":"王","normalZy":"ㄨㄤˊ","impostor":"主","impostorZy":"ㄓㄨˇ","tip":"「主」的頭頂多了一點，像戴著[ㄓㄜ˙]小王冠！"},{"id":"i9","normal":"日","normalZy":"ㄖˋ","impostor":"目","impostorZy":"ㄇㄨˋ","tip":"「日」裡面只有一橫，「目」裡面有兩橫比較高瘦！"},{"id":"i10","normal":"日","normalZy":"ㄖˋ","impostor":"曰","impostorZy":"ㄩㄝ","tip":"「日」瘦瘦高高的，「曰」胖胖扁扁的像張開嘴巴說話！"},{"id":"i11","normal":"本","normalZy":"ㄅㄣˇ","impostor":"末","impostorZy":"ㄇㄛˋ","tip":"「本」短橫在樹根下面，「末」長[ㄔㄤˊ]橫在樹梢上面！"},{"id":"i12","normal":"末","normalZy":"ㄇㄛˋ","impostor":"未","impostorZy":"ㄨㄟˋ","tip":"「末」是上長[ㄔㄤˊ]下短，「未」是上短下長[ㄔㄤˊ]！"},{"id":"i13","normal":"由","normalZy":"ㄧㄡˊ","impostor":"甲","impostorZy":"ㄐㄧㄚˇ","tip":"「由」的直豎往上探頭，「甲」的直豎往下伸腳！"},{"id":"i14","normal":"由","normalZy":"ㄧㄡˊ","impostor":"田","impostorZy":"ㄊㄧㄢˊ","tip":"「田」的直豎乖乖待在盒子裡面，「由」會往上面衝出來！"},{"id":"i15","normal":"天","normalZy":"ㄊㄧㄢ","impostor":"夫","impostorZy":"ㄈㄨ","tip":"「天」的頭頂平平的，「夫」的中間會往上穿出頭頂！"},{"id":"i16","normal":"人","normalZy":"ㄖㄣˊ","impostor":"入","impostorZy":"ㄖㄨˋ","tip":"「人」是左邊撇比較高，「入」是右邊捺往上翹比較高！"},{"id":"i17","normal":"牛","normalZy":"ㄋㄧㄡˊ","impostor":"午","impostorZy":"ㄨˇ","tip":"「牛」的中間會往上穿出頭頂像牛角[ㄐㄧㄠˇ]，「午」的頭頂是平的！"},{"id":"i18","normal":"干","normalZy":"ㄍㄢ","impostor":"千","impostorZy":"ㄑㄧㄢ","tip":"「干」上面是一橫，「千」上面是一撇！"},{"id":"i19","normal":"己","normalZy":"ㄐㄧˇ","impostor":"已","impostorZy":"ㄧˇ","tip":"「己」嘴巴全開，「已」半開，「巳」全關起來！"},{"id":"i20","normal":"刀","normalZy":"ㄉㄠ","impostor":"力","impostorZy":"ㄌㄧˋ","tip":"「力」的撇會往上穿過肩膀，「刀」不會穿出去喔！"},{"id":"i21","normal":"九","normalZy":"ㄐㄧㄡˇ","impostor":"丸","impostorZy":"ㄨㄢˊ","tip":"「丸」裡面多了一顆小圓點，就像一顆貢丸！"},{"id":"i22","normal":"烏","normalZy":"ㄨ","impostor":"鳥","impostorZy":"ㄋㄧㄠˇ","tip":"「鳥」裡面有一點像眼睛，烏鴉太黑了所以「烏」看不見眼睛！"},{"id":"i23","normal":"免","normalZy":"ㄇㄧㄢˇ","impostor":"兔","impostorZy":"ㄊㄨˋ","tip":"「兔」右下角多了一點，就像小白兔毛茸茸的短尾巴！"},{"id":"i24","normal":"買","normalZy":"ㄇㄞˇ","impostor":"賣","impostorZy":"ㄇㄞˋ","tip":"「賣」的頭頂多戴了一個「士」帽子，表示有東西可以賣出去！"},{"id":"i25","normal":"清","normalZy":"ㄑㄧㄥ","impostor":"請","impostorZy":"ㄑㄧㄥˇ","tip":"「清」左邊是三點水，「請」左邊是言字旁代表說話！"},{"id":"i26","normal":"他","normalZy":"ㄊㄚ","impostor":"她","impostorZy":"ㄊㄚ","tip":"「他」左邊是人字旁，「她」左邊是女字旁專門指女生！"},{"id":"i27","normal":"池","normalZy":"ㄔˊ","impostor":"地","impostorZy":"ㄉㄧˋ","tip":"「池」左邊是水部裝滿水，「地」左邊是土部踩在腳下！"},{"id":"i28","normal":"媽","normalZy":"ㄇㄚ","impostor":"嗎","impostorZy":"ㄇㄚ˙","tip":"「媽」左邊是女部，「嗎」左邊是口部用來問問題！"},{"id":"i29","normal":"拍","normalZy":"ㄆㄞ","impostor":"怕","impostorZy":"ㄆㄚˋ","tip":"「拍」左邊是提手旁用手拍，「怕」左邊是豎心旁心裡害怕！"},{"id":"i30","normal":"桃","normalZy":"ㄊㄠˊ","impostor":"跳","impostorZy":"ㄊㄧㄠˋ","tip":"「桃」左邊是木部的水果樹，「跳」左邊是足部用腳跳！"},{"id":"i31","normal":"沙","normalZy":"ㄕㄚ","impostor":"炒","impostorZy":"ㄔㄠˇ","tip":"「沙」左邊是三點水在海邊，「炒」左邊是火部在鍋裡煮！"},{"id":"i32","normal":"波","normalZy":"ㄅㄛ","impostor":"坡","impostorZy":"ㄆㄛ","tip":"「波」左邊是水部海浪，「坡」左邊是土部山坡！"},{"id":"i33","normal":"住","normalZy":"ㄓㄨˋ","impostor":"柱","impostorZy":"ㄓㄨˋ","tip":"「住」左邊是人部住進家裡，「柱」左邊是木部撐起屋頂！"},{"id":"i34","normal":"河","normalZy":"ㄏㄜˊ","impostor":"呵","impostorZy":"ㄏㄜ","tip":"「河」左邊是三點水的小河，「呵」左邊是口部張嘴笑！"},{"id":"i35","normal":"打","normalZy":"ㄉㄚˇ","impostor":"叮","impostorZy":"ㄉㄧㄥ","tip":"「打」左邊是提手旁，「叮」左邊是口部發出聲音！"},{"id":"i36","normal":"爪","normalZy":"ㄓㄨㄚˇ","impostor":"瓜","impostorZy":"ㄍㄨㄚ","tip":"「瓜」中間多了一個小點，就像西瓜裡面藏著[ㄓㄜ˙]一顆種子！"}],"FACTORY_RADICALS":[{"sym":"氵","name":"水部","theme":"愛噴水","power":"走到哪裡都帶著[ㄓㄜ˙]迷你噴泉，還會吐出七彩大泡泡！","adj":"水花"},{"sym":"火","name":"火部","theme":"會噴火","power":"打噴嚏就會噴出暖呼呼的小火花，最會幫忙烤棉花糖！","adj":"噴火"},{"sym":"木","name":"木部","theme":"長[ㄓㄤˇ]樹枝","power":"頭頂隨時會開出小花和樹葉，是森林裡最會躲貓貓的冠軍！","adj":"大樹"},{"sym":"扌","name":"手部","theme":"千手王","power":"一次能同時擊掌、抓癢、摺紙飛機，超級愛幫忙！","adj":"萬能手"},{"sym":"口","name":"口部","theme":"大嗓門","power":"一開口就能唱出超大聲的搖滾樂，還會模仿各種動物叫！","adj":"大嘴"},{"sym":"⻊","name":"足部","theme":"飛毛腿","power":"穿著[ㄓㄜ˙]彈簧球鞋，一步就能跳過整座公園！","adj":"飛腳"},{"sym":"日","name":"日部","theme":"發光體","power":"身上像小太陽一樣亮晶晶，晚上出門完全不需要手電筒！","adj":"閃亮"},{"sym":"忄","name":"心部","theme":"愛撒嬌","power":"感應得到大家的心情，只要抱抱牠就會馬上變開心！","adj":"暖心"},{"sym":"虫","name":"蟲部","theme":"小昆蟲","power":"背上有透明小翅膀，會發出嗡嗡嗡的可愛節拍！","adj":"蟲蟲"},{"sym":"女","name":"女部","theme":"愛漂亮","power":"出門一定要戴蝴蝶結，會用魔法把世界變漂亮！","adj":"公主"},{"sym":"訁","name":"言部","theme":"話匣子","power":"每天都能講一百個笑話和冒險故事，完全不會累！","adj":"愛講話"},{"sym":"亻","name":"人部","theme":"好夥伴","power":"最喜歡跟小朋友一起寫功課、玩積木、去郊遊！","adj":"超人"}],"FACTORY_ROOTS":[{"char":"青","nick":"青青","vibe":"綠油油的"},{"char":"包","nick":"包包","vibe":"圓滾滾的"},{"char":"白","nick":"白白","vibe":"像棉花糖的"},{"char":"也","nick":"也也","vibe":"愛跟屁蟲的"},{"char":"馬","nick":"馬馬","vibe":"跑超快的"},{"char":"古","nick":"古古","vibe":"來自古代的"},{"char":"台","nick":"台台","vibe":"愛站舞台的"},{"char":"工","nick":"工工","vibe":"愛蓋房子的"},{"char":"少","nick":"少少","vibe":"迷你可愛的"},{"char":"丁","nick":"丁丁","vibe":"叮噹響的"},{"char":"可","nick":"可可","vibe":"甜滋滋的"},{"char":"主","nick":"主主","vibe":"戴小皇冠的"}],"FACTORY_REAL":{"氵+青":{"char":"清","zy":"ㄑㄧㄥ","word":"清水","emoji":"💧","desc":"水很乾淨透明，看得一乾二淨！"},"日+青":{"char":"晴","zy":"ㄑㄧㄥˊ","word":"晴天","emoji":"☀️","desc":"太陽公公出來了，天氣真好！"},"忄+青":{"char":"情","zy":"ㄑㄧㄥˊ","word":"心情","emoji":"❤️","desc":"心裡開心或難過的感覺！"},"虫+青":{"char":"蜻","zy":"ㄑㄧㄥ","word":"蜻蜓","emoji":"🪰","desc":"透明翅膀、長[ㄔㄤˊ]尾巴的小昆蟲！"},"訁+青":{"char":"請","zy":"ㄑㄧㄥˇ","word":"請問","emoji":"🙏","desc":"很有禮貌地開口說話！"},"亻+青":{"char":"倩","zy":"ㄑㄧㄢˋ","word":"倩影","emoji":"✨","desc":"形容人美麗動人的樣子！"},"氵+包":{"char":"泡","zy":"ㄆㄠˋ","word":"泡泡","emoji":"🫧","desc":"水裡吹出來圓滾滾的透明球！"},"火+包":{"char":"炮","zy":"ㄆㄠˋ","word":"鞭炮","emoji":"🧨","desc":"點火就會碰碰響的大砲和鞭炮！"},"扌+包":{"char":"抱","zy":"ㄅㄠˋ","word":"擁抱","emoji":"🤗","desc":"張開雙手緊緊摟住最愛的人！"},"口+包":{"char":"咆","zy":"ㄆㄠˊ","word":"咆哮","emoji":"🦁","desc":"獅子張大嘴巴大聲吼叫！"},"⻊+包":{"char":"跑","zy":"ㄆㄠˇ","word":"跑步","emoji":"🏃","desc":"邁開雙腳快速往前衝！"},"氵+白":{"char":"泊","zy":"ㄅㄛˊ","word":"停泊","emoji":"⛵","desc":"船兒安穩停靠在岸邊！"},"木+白":{"char":"柏","zy":"ㄅㄛˊ","word":"柏樹","emoji":"🌲","desc":"高大筆直的常青大樹！"},"扌+白":{"char":"拍","zy":"ㄆㄞ","word":"拍手","emoji":"👏","desc":"用手輕輕打或拍掌鼓勵！"},"忄+白":{"char":"怕","zy":"ㄆㄚˋ","word":"害怕","emoji":"😨","desc":"心裡覺得緊張或膽小！"},"亻+白":{"char":"伯","zy":"ㄅㄛˊ","word":"伯伯","emoji":"👨","desc":"爸爸的哥哥叫做伯伯！"},"氵+也":{"char":"池","zy":"ㄔˊ","word":"水池","emoji":"🏞️","desc":"裝滿水的小池塘！"},"女+也":{"char":"她","zy":"ㄊㄚ","word":"她們","emoji":"👧","desc":"用來稱呼女生的字！"},"亻+也":{"char":"他","zy":"ㄊㄚ","word":"他們","emoji":"👦","desc":"用來稱呼別人的字！"},"口+馬":{"char":"嗎","zy":"ㄇㄚ˙","word":"好嗎","emoji":"❓","desc":"放在句子最後面用來問問題！"},"虫+馬":{"char":"螞","zy":"ㄇㄚˇ","word":"螞蟻","emoji":"🐜","desc":"成群結隊愛搬食物的小昆蟲！"},"女+馬":{"char":"媽","zy":"ㄇㄚ","word":"媽媽","emoji":"👩","desc":"最愛我們、每天照顧我們的母親！"},"木+古":{"char":"枯","zy":"ㄎㄨ","word":"枯樹","emoji":"🍂","desc":"樹木乾掉、葉子變黃落下來！"},"口+古":{"char":"咕","zy":"ㄍㄨ","word":"咕嚕","emoji":"🗣️","desc":"肚子餓或是大口喝水的聲音！"},"女+古":{"char":"姑","zy":"ㄍㄨ","word":"姑姑","emoji":"👩","desc":"爸爸的姊妹叫做姑姑！"},"亻+古":{"char":"估","zy":"ㄍㄨ","word":"估計","emoji":"🤔","desc":"心裡大概算一算、猜一猜！"},"氵+台":{"char":"治","zy":"ㄓˋ","word":"治療","emoji":"🩺","desc":"醫生幫忙治好感冒，古人也用來治水！"},"扌+台":{"char":"抬","zy":"ㄊㄞˊ","word":"抬頭","emoji":"🙌","desc":"用手把東西舉起來，或把頭仰高！"},"忄+台":{"char":"怡","zy":"ㄧˊ","word":"怡然","emoji":"😊","desc":"心裡非常快樂又舒服！"},"女+台":{"char":"始","zy":"ㄕˇ","word":"開始","emoji":"🎬","desc":"事情剛剛起步的第一步！"},"氵+工":{"char":"江","zy":"ㄐㄧㄤ","word":"大江","emoji":"🌊","desc":"非常寬廣奔流的大河！"},"木+工":{"char":"杠","zy":"ㄍㄤˋ","word":"單杠","emoji":"🪵","desc":"公園裡粗粗的橫木棍！"},"扌+工":{"char":"扛","zy":"ㄎㄤˊ","word":"扛起來","emoji":"💪","desc":"用手把重[ㄓㄨㄥˋ]東西舉到肩膀上！"},"虫+工":{"char":"虹","zy":"ㄏㄨㄥˊ","word":"彩虹","emoji":"🌈","desc":"下完雨天空出現的七彩拱橋！"},"氵+少":{"char":"沙","zy":"ㄕㄚ","word":"沙灘","emoji":"🏖️","desc":"海邊細細軟軟可以堆城堡的小顆粒！"},"火+少":{"char":"炒","zy":"ㄔㄠˇ","word":"炒飯","emoji":"🍳","desc":"開火把美味食材在鍋裡翻動！"},"扌+少":{"char":"抄","zy":"ㄔㄠ","word":"抄寫","emoji":"✍️","desc":"拿筆照著[ㄓㄜ˙]寫進本子裡！"},"口+少":{"char":"吵","zy":"ㄔㄠˇ","word":"吵鬧","emoji":"📢","desc":"嘴巴大聲喊叫太喧鬧！"},"女+少":{"char":"妙","zy":"ㄇㄧㄠˋ","word":"奇妙","emoji":"✨","desc":"非常神奇又好玩的主意！"},"氵+丁":{"char":"汀","zy":"ㄊㄧㄥ","word":"沙汀","emoji":"🏝️","desc":"水邊平平的小沙地！"},"扌+丁":{"char":"打","zy":"ㄉㄚˇ","word":"打球","emoji":"⚾","desc":"用手揮動、拍打或打開！"},"口+丁":{"char":"叮","zy":"ㄉㄧㄥ","word":"叮咚","emoji":"🔔","desc":"電鈴響起來或蚊子咬一口！"},"訁+丁":{"char":"訂","zy":"ㄉㄧㄥˋ","word":"訂購","emoji":"📝","desc":"先說好約定要買或要做的事！"},"亻+丁":{"char":"仃","zy":"ㄉㄧㄥ","word":"伶仃","emoji":"🚶","desc":"孤單一個人的樣子！"},"氵+可":{"char":"河","zy":"ㄏㄜˊ","word":"小河","emoji":"🏞️","desc":"彎彎曲曲、小魚游來游去的水道！"},"木+可":{"char":"柯","zy":"ㄎㄜ","word":"枝柯","emoji":"🌳","desc":"樹木的枝幹，也是常見的姓氏！"},"口+可":{"char":"呵","zy":"ㄏㄜ","word":"呵呵笑","emoji":"😄","desc":"張開嘴巴開心地笑出聲！"},"亻+可":{"char":"何","zy":"ㄏㄜˊ","word":"如何","emoji":"❓","desc":"「什麼」或「怎麼樣」的意思！"},"氵+主":{"char":"注","zy":"ㄓㄨˋ","word":"注意","emoji":"👀","desc":"水流進去，也表示專心看！"},"火+主":{"char":"炷","zy":"ㄓㄨˋ","word":"一炷香","emoji":"🕯️","desc":"點燃的香或燭心！"},"木+主":{"char":"柱","zy":"ㄓㄨˋ","word":"柱子","emoji":"🏛️","desc":"直挺挺撐住屋頂的粗木頭！"},"扌+主":{"char":"拄","zy":"ㄓㄨˇ","word":"拄枴杖","emoji":"🦯","desc":"用手撐著[ㄓㄜ˙]枴杖慢慢走！"},"虫+主":{"char":"蛀","zy":"ㄓㄨˋ","word":"蛀牙","emoji":"🦷","desc":"被小蟲咬出黑黑的小洞！"},"訁+主":{"char":"註","zy":"ㄓㄨˋ","word":"註解","emoji":"📖","desc":"寫文字來解釋說明！"},"亻+主":{"char":"住","zy":"ㄓㄨˋ","word":"住在","emoji":"🏠","desc":"人們生活在溫暖的房子裡！"}},"BADGES":[{"stars":5,"icon":"🌱","name":"漢字小見習生","desc":"收集滿五顆星星解鎖！"},{"stars":15,"icon":"✏️","name":"筆畫小精靈","desc":"收集滿十五顆星星解鎖！"},{"stars":30,"icon":"🎩","name":"部首魔術師","desc":"收集滿三十顆星星解鎖！"},{"stars":50,"icon":"🔍","name":"火眼金睛偵探","desc":"收集滿五十顆星星解鎖！"},{"stars":75,"icon":"🧭","name":"詞彙冒險王","desc":"收集滿七十五顆星星解鎖！"},{"stars":100,"icon":"🧙‍♂️","name":"漢字大魔法師","desc":"收集滿一百顆星星解鎖！"},{"stars":125,"icon":"🚀","name":"文字星際守護者","desc":"收集滿一百二十五顆星星解鎖！"},{"stars":150,"icon":"🌌","name":"漢字宇宙大巫師","desc":"收集滿一百五十顆星星解鎖！"}]};
+const {
+  ZY_MAP,
+  STROKE_QUESTIONS,
+  RADICAL_MISSIONS,
+  IMPOSTOR_PAIRS,
+  FACTORY_RADICALS,
+  FACTORY_ROOTS,
+  FACTORY_REAL,
+  BADGES
+} = APP_DATA;
+
+const SafeStore = (() => {
+  let mem = {};
+  return {
+    get(key) {
+      try {
+        const v = window.localStorage.getItem(key);
+        return v !== null ? v : (mem[key] ?? null);
+      } catch (e) { return mem[key] ?? null; }
+    },
+    set(key, val) {
+      mem[key] = val;
+      try { window.localStorage.setItem(key, val); } catch (e) {}
+    }
+  };
+})();
+
+const STORAGE_KEY = 'hanzi_magic_house_v4_offline';
+
+let state = {
+  stars: 0,
+  showZhuyin: true,
+  sizeXL: false,
+  soundOn: true,
+  solvedStrokes: [],
+  solvedRadicals: [],
+  solvedImpostors: [],
+  collectedHanzi: {},
+  collectedMonsters: {},
+  unlockedBadges: [],
+  impostorGridSize: 3
+};
+
+function loadState() {
+  try {
+    const raw = SafeStore.get(STORAGE_KEY);
+    if (raw) state = Object.assign(state, JSON.parse(raw));
+  } catch (e) {}
+}
+function saveState() {
+  try { SafeStore.set(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+let audioCtx = null;
+function ensureAudio() {
+  if (!state.soundOn) return null;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!audioCtx) audioCtx = new AC();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    return audioCtx;
+  } catch (e) { return null; }
+}
+
+function playTone(freqs, dur = 0.13, type = 'sine', vol = 0.16) {
+  const ctx = ensureAudio();
+  if (!ctx) return;
+  try {
+    const now = ctx.currentTime;
+    freqs.forEach((f, idx) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(f, now + idx * (dur * 0.85));
+      gain.gain.setValueAtTime(0.001, now + idx * (dur * 0.85));
+      gain.gain.exponentialRampToValueAtTime(vol, now + idx * (dur * 0.85) + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * (dur * 0.85) + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + idx * (dur * 0.85));
+      osc.stop(now + idx * (dur * 0.85) + dur + 0.02);
+    });
+  } catch (e) {}
+}
+
+function sfxSuccess() { playTone([523.25, 659.25, 783.99, 1046.5], 0.12, 'triangle', 0.2); }
+function sfxWrong()   { playTone([260, 210], 0.15, 'sawtooth', 0.10); }
+function sfxMagic()   { playTone([440, 554.37, 659.25, 880, 1108.73], 0.1, 'sine', 0.16); }
+function sfxTap()     { playTone([620], 0.05, 'sine', 0.08); }
+
+let twVoice = null;
+function pickTwVoice() {
+  try {
+    if (!('speechSynthesis' in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    twVoice =
+      voices.find(v => /zh[-_]TW/i.test(v.lang) && /Meijia|Google|Yating|Hanhan/i.test(v.name)) ||
+      voices.find(v => /zh[-_]TW/i.test(v.lang)) ||
+      voices.find(v => /zh[-_]Hant/i.test(v.lang)) ||
+      voices.find(v => /^zh/i.test(v.lang)) ||
+      null;
+  } catch (e) {}
+  return twVoice;
+}
+if ('speechSynthesis' in window) {
+  try { pickTwVoice(); window.speechSynthesis.onvoiceschanged = pickTwVoice; } catch (e) {}
+}
+
+function cleanTextForSpeech(text) {
+  return String(text || '')
+    .replace(/\[[^\]]+\]/g, '')
+    .replace(/□+/g, '什麼')
+    .replace(/[✨🧪🕵️🏆💡🔀🔊🎯🔮🏅📖👾⭐🗑️]/g, '');
+}
+
+function speak(text) {
+  if (!state.soundOn) return;
+  try {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const msg = new SpeechSynthesisUtterance(cleanTextForSpeech(text));
+    msg.lang = 'zh-TW';
+    msg.rate = 0.92;
+    msg.pitch = 1.08;
+    const v = pickTwVoice();
+    if (v) msg.voice = v;
+    window.speechSynthesis.speak(msg);
+  } catch (e) {}
+}
+
+function renderSingleCharZy(ch, zy) {
+  if (!zy) return `<span class="zy-plain">${ch}</span>`;
+  let tone = '';
+  let body = zy;
+  const last = zy.slice(-1);
+  if (last === 'ˊ' || last === 'ˇ' || last === 'ˋ' || last === '˙') {
+    tone = last;
+    body = zy.slice(0, -1);
+  }
+  const syms = [...body].map(s => `<span>${s}</span>`).join('');
+  if (tone === '˙') {
+    return `<span class="zy-unit"><span class="zy-char">${ch}</span><span class="zy-bopo"><span class="zy-col"><span class="zy-dot">˙</span>${syms}</span></span></span>`;
+  }
+  const toneHtml = tone ? `<span class="zy-tone">${tone}</span>` : '';
+  return `<span class="zy-unit"><span class="zy-char">${ch}</span><span class="zy-bopo"><span class="zy-col">${syms}</span>${toneHtml}</span></span>`;
+}
+
+function zyHTML(text) {
+  const str = String(text || '');
+  let out = '';
+  let i = 0;
+  while (i < str.length) {
+    const ch = str[i];
+    if (i + 1 < str.length && str[i + 1] === '[') {
+      const end = str.indexOf(']', i + 2);
+      if (end !== -1) {
+        out += renderSingleCharZy(ch, str.slice(i + 2, end));
+        i = end + 1;
+        continue;
+      }
+    }
+    out += ZY_MAP[ch] ? renderSingleCharZy(ch, ZY_MAP[ch]) : `<span class="zy-plain">${ch}</span>`;
+    i++;
+  }
+  return out;
+}
+
+function hydrateStaticZy() {
+  document.querySelectorAll('[data-zy]').forEach(el => {
+    el.innerHTML = zyHTML(el.getAttribute('data-zy'));
+  });
+  document.getElementById('brandTitle').innerHTML = zyHTML('漢字魔法變身屋');
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.innerHTML = zyHTML(msg);
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+}
+
+function spawnConfetti() {
+  const layer = document.getElementById('confettiLayer');
+  const icons = ['⭐', '🌟', '✨', '🎉', '💫', '🪄'];
+  const cx = window.innerWidth / 2;
+  const cy = window.innerHeight * 0.42;
+  for (let i = 0; i < 18; i++) {
+    const sp = document.createElement('div');
+    sp.className = 'star-particle';
+    sp.textContent = icons[i % icons.length];
+    const angle = (Math.PI * 2 * i) / 18 + (Math.random() - 0.5) * 0.3;
+    const dist = 110 + Math.random() * 190;
+    sp.style.left = cx + 'px';
+    sp.style.top = cy + 'px';
+    sp.style.setProperty('--dx', Math.round(Math.cos(angle) * dist) + 'px');
+    sp.style.setProperty('--dy', Math.round(Math.sin(angle) * dist - 60) + 'px');
+    layer.appendChild(sp);
+    setTimeout(() => sp.remove(), 1100);
+  }
+}
+
+function addStar(amount = 1) {
+  state.stars += amount;
+  document.getElementById('starCount').textContent = state.stars;
+  const pill = document.getElementById('starPill');
+  pill.classList.remove('pop');
+  void pill.offsetWidth;
+  pill.classList.add('pop');
+  setTimeout(() => pill.classList.remove('pop'), 260);
+
+  BADGES.forEach(b => {
+    if (state.stars >= b.stars && !state.unlockedBadges.includes(b.name)) {
+      state.unlockedBadges.push(b.name);
+      showToast(`🏅 恭喜解鎖獎章：${b.name}！`);
+    }
+  });
+  saveState();
+}
+
+function collectHanzi(char, zy, word, emoji) {
+  if (!state.collectedHanzi[char]) {
+    state.collectedHanzi[char] = { char, zy, word, emoji };
+    saveState();
+  }
+}
+
+function updateHeaderControls() {
+  document.body.classList.toggle('hide-zhuyin', !state.showZhuyin);
+  document.body.classList.toggle('size-xl', state.sizeXL);
+
+  const zBtn = document.getElementById('btnToggleZy');
+  zBtn.className = 'ctrl-chip' + (state.showZhuyin ? ' on' : '');
+  zBtn.innerHTML = 'ㄅ ' + zyHTML(state.showZhuyin ? '注音：開' : '注音：關');
+
+  const sBtn = document.getElementById('btnToggleSize');
+  sBtn.className = 'ctrl-chip' + (state.sizeXL ? ' on' : '');
+  sBtn.innerHTML = '🔎 ' + zyHTML(state.sizeXL ? '字體：特大' : '字體：大');
+
+  const aBtn = document.getElementById('btnToggleSound');
+  aBtn.className = 'ctrl-chip' + (state.soundOn ? ' on' : '');
+  aBtn.innerHTML = (state.soundOn ? '🔊 ' : '🔇 ') + zyHTML(state.soundOn ? '語音：開' : '語音：關');
+
+  document.getElementById('starCount').textContent = state.stars;
+}
+
+function toggleZhuyin() { sfxTap(); state.showZhuyin = !state.showZhuyin; saveState(); updateHeaderControls(); }
+function toggleSize()   { sfxTap(); state.sizeXL = !state.sizeXL; saveState(); updateHeaderControls(); }
+function toggleSound()  {
+  state.soundOn = !state.soundOn;
+  if (!state.soundOn && 'speechSynthesis' in window) { try { window.speechSynthesis.cancel(); } catch(e){} }
+  else sfxTap();
+  saveState();
+  updateHeaderControls();
+}
+
+function switchTab(tab) {
+  sfxTap();
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  ['stroke', 'radical', 'impostor', 'book'].forEach(t => {
+    document.getElementById('tab-' + t).classList.toggle('hidden', t !== tab);
+  });
+  if (tab === 'book') renderBook();
+}
+
+function pickSmartQuestion(list, solvedIds, currentId) {
+  const unsolved = list.filter(q => !solvedIds.includes(q.id) && q.id !== currentId);
+  if (unsolved.length > 0) return unsolved[Math.floor(Math.random() * unsolved.length)];
+  const pool = list.filter(q => q.id !== currentId);
+  return pool[Math.floor(Math.random() * pool.length)] || list[0];
+}
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/* ==================== TAB 1: STROKE MAGIC ==================== */
+let curStroke = null;
+let strokeSolvedNow = false;
+let strokeHintOpen = false;
+
+function renderStrokeQuestion() {
+  strokeSolvedNow = false;
+  strokeHintOpen = false;
+  document.getElementById('strokeProgress').innerHTML =
+    zyHTML('進度') + ` ${state.solvedStrokes.length} / ${STROKE_QUESTIONS.length}`;
+
+  document.getElementById('strokeBaseTile').textContent = curStroke.base;
+  const targetTile = document.getElementById('strokeTargetTile');
+  targetTile.textContent = '？';
+  targetTile.className = 'hero-tile mystery-tile';
+
+  const opBadge = document.getElementById('strokeOpBadge');
+  opBadge.className = 'op-badge ' + (curStroke.op === '加一筆' ? 'add' : curStroke.op === '減一筆' ? 'sub' : 'mov');
+  const opIcon = curStroke.op === '加一筆' ? '➕ ' : curStroke.op === '減一筆' ? '➖ ' : '🪄 ';
+  opBadge.innerHTML = opIcon + zyHTML(curStroke.op);
+
+  document.getElementById('strokeRiddle').innerHTML = zyHTML(curStroke.riddle);
+  const drawer = document.getElementById('strokeHintDrawer');
+  drawer.classList.remove('show');
+  drawer.innerHTML = '💡 ' + zyHTML('提示線索：' + curStroke.hint);
+
+  const res = document.getElementById('strokeResult');
+  res.className = 'result-box';
+  res.innerHTML = '';
+
+  const optsWrap = document.getElementById('strokeOptions');
+  optsWrap.innerHTML = '';
+  shuffle(curStroke.options).forEach(opt => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    btn.textContent = opt;
+    btn.onclick = () => checkStrokeAnswer(opt, btn);
+    optsWrap.appendChild(btn);
+  });
+}
+
+function nextStrokeQuestion(manual = false) {
+  if (manual) sfxTap();
+  curStroke = pickSmartQuestion(STROKE_QUESTIONS, state.solvedStrokes, curStroke ? curStroke.id : null);
+  renderStrokeQuestion();
+}
+
+function speakStrokeRiddle() { speak(`${curStroke.base}，${curStroke.op}。${curStroke.riddle}`); }
+
+function toggleStrokeHint() {
+  sfxTap();
+  strokeHintOpen = !strokeHintOpen;
+  document.getElementById('strokeHintDrawer').classList.toggle('show', strokeHintOpen);
+  if (strokeHintOpen) speak('提示線索，' + curStroke.hint);
+}
+
+function checkStrokeAnswer(opt, btn) {
+  if (strokeSolvedNow) return;
+  const res = document.getElementById('strokeResult');
+  if (opt === curStroke.target) {
+    strokeSolvedNow = true;
+    btn.classList.add('correct');
+    document.querySelectorAll('#strokeOptions .opt-btn').forEach(b => b.disabled = true);
+
+    const targetTile = document.getElementById('strokeTargetTile');
+    targetTile.className = 'hero-tile';
+    targetTile.textContent = curStroke.target;
+
+    sfxSuccess();
+    spawnConfetti();
+    if (!state.solvedStrokes.includes(curStroke.id)) state.solvedStrokes.push(curStroke.id);
+    collectHanzi(curStroke.target, curStroke.zhuyin, curStroke.word, curStroke.emoji);
+    addStar(1);
+    document.getElementById('strokeProgress').innerHTML =
+      zyHTML('進度') + ` ${state.solvedStrokes.length} / ${STROKE_QUESTIONS.length}`;
+
+    res.className = 'result-box win show';
+    res.innerHTML = `
+      <div class="win-top">
+        <div class="win-char-card">${renderSingleCharZy(curStroke.target, curStroke.zhuyin)}</div>
+        <div class="win-emoji">${curStroke.emoji}</div>
+      </div>
+      <div class="win-meta">
+        <div>🎉 ${zyHTML('太棒了！變身成功！')}</div>
+        <div style="margin:6px 0;"><span class="win-word-pill">${zyHTML('例詞：' + curStroke.word)}</span></div>
+        <div>🪄 ${zyHTML(curStroke.explain)}</div>
+        <div style="margin-top:14px;">
+          <button class="btn btn-primary btn-colored" onclick="nextStrokeQuestion(true)">➡️ ${zyHTML('下一題')}</button>
+        </div>
+      </div>
+    `;
+    speak(`答對囉！${curStroke.target}，${curStroke.word}。${curStroke.explain}`);
+  } else {
+    sfxWrong();
+    btn.classList.add('wrong');
+    btn.disabled = true;
+    res.className = 'result-box try show';
+    res.innerHTML = '🤔 ' + zyHTML('再想想看，差一點點喔！');
+    speak('再想想看，差一點點喔！');
+  }
+}
+
+/* ==================== TAB 2: RADICAL LAB ==================== */
+let radicalMode = 'mission';
+let curRad = null;
+let radSolvedNow = false;
+let radHintOpen = false;
+
+function switchRadicalMode(mode) {
+  sfxTap();
+  radicalMode = mode;
+  document.getElementById('subMissionBtn').classList.toggle('active', mode === 'mission');
+  document.getElementById('subFactoryBtn').classList.toggle('active', mode === 'factory');
+  document.getElementById('radical-mission-view').classList.toggle('hidden', mode !== 'mission');
+  document.getElementById('radical-factory-view').classList.toggle('hidden', mode !== 'factory');
+  updateRadicalProgress();
+}
+
+function updateRadicalProgress() {
+  const el = document.getElementById('radicalProgress');
+  if (radicalMode === 'mission') {
+    el.innerHTML = zyHTML('進度') + ` ${state.solvedRadicals.length} / ${RADICAL_MISSIONS.length}`;
+  } else {
+    el.innerHTML = `👾 ${Object.keys(state.collectedMonsters).length} ` + zyHTML('隻怪獸');
+  }
+}
+
+function renderRadicalMission() {
+  radSolvedNow = false;
+  radHintOpen = false;
+  updateRadicalProgress();
+
+  const slot = document.getElementById('radSlotTile');
+  slot.className = 'hero-tile mystery-tile';
+  slot.textContent = '？';
+  document.getElementById('radRootTile').textContent = curRad.root;
+  const ans = document.getElementById('radAnsTile');
+  ans.className = 'hero-tile mystery-tile';
+  ans.textContent = '？';
+
+  document.getElementById('radRiddle').innerHTML = zyHTML(curRad.riddle);
+  const drawer = document.getElementById('radHintDrawer');
+  drawer.classList.remove('show');
+  drawer.innerHTML = '💡 ' + zyHTML('提示線索：' + curRad.hint);
+
+  const res = document.getElementById('radResult');
+  res.className = 'result-box';
+  res.innerHTML = '';
+
+  const optsWrap = document.getElementById('radOptions');
+  optsWrap.innerHTML = '';
+  shuffle(curRad.options).forEach(opt => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn rad-style';
+    btn.textContent = opt;
+    btn.onclick = () => checkRadicalAnswer(opt, btn);
+    optsWrap.appendChild(btn);
+  });
+}
+
+function nextRadicalQuestion(manual = false) {
+  if (manual) sfxTap();
+  curRad = pickSmartQuestion(RADICAL_MISSIONS, state.solvedRadicals, curRad ? curRad.id : null);
+  renderRadicalMission();
+}
+
+function speakRadicalRiddle() { speak(`${curRad.root}，加上哪個部首？${curRad.riddle}`); }
+
+function toggleRadicalHint() {
+  sfxTap();
+  radHintOpen = !radHintOpen;
+  document.getElementById('radHintDrawer').classList.toggle('show', radHintOpen);
+  if (radHintOpen) speak('提示線索，' + curRad.hint);
+}
+
+function checkRadicalAnswer(opt, btn) {
+  if (radSolvedNow) return;
+  const res = document.getElementById('radResult');
+  if (opt === curRad.radical) {
+    radSolvedNow = true;
+    btn.classList.add('correct');
+    document.querySelectorAll('#radOptions .opt-btn').forEach(b => b.disabled = true);
+
+    const slot = document.getElementById('radSlotTile');
+    slot.className = 'hero-tile teal-tile';
+    slot.textContent = curRad.radical;
+    const ans = document.getElementById('radAnsTile');
+    ans.className = 'hero-tile';
+    ans.textContent = curRad.target;
+
+    sfxSuccess();
+    spawnConfetti();
+    if (!state.solvedRadicals.includes(curRad.id)) state.solvedRadicals.push(curRad.id);
+    collectHanzi(curRad.target, curRad.zhuyin, curRad.word, curRad.emoji);
+    addStar(1);
+    updateRadicalProgress();
+
+    res.className = 'result-box win show';
+    res.innerHTML = `
+      <div class="win-top">
+        <div class="win-char-card">${renderSingleCharZy(curRad.target, curRad.zhuyin)}</div>
+        <div class="win-emoji">${curRad.emoji}</div>
+      </div>
+      <div class="win-meta">
+        <div>🎉 ${zyHTML('合體成功！發現真實國字！')}</div>
+        <div style="margin:6px 0;">
+          <span class="win-word-pill">${zyHTML(curRad.radName + '（' + curRad.radMeaning + '）')}</span>
+          <span class="win-word-pill">${zyHTML('例詞：' + curRad.word)}</span>
+        </div>
+        <div style="margin-top:14px;">
+          <button class="btn btn-teal btn-colored" onclick="nextRadicalQuestion(true)">➡️ ${zyHTML('下一題')}</button>
+        </div>
+      </div>
+    `;
+    speak(`合體成功！${curRad.radName}加上${curRad.root}，變成${curRad.target}，${curRad.word}！${curRad.radName}${curRad.radMeaning}！`);
+  } else {
+    sfxWrong();
+    btn.classList.add('wrong');
+    btn.disabled = true;
+    res.className = 'result-box try show';
+    res.innerHTML = '🤔 ' + zyHTML('再想想看，差一點點喔！');
+    speak('再想想看，這個部首不太對喔！');
+  }
+}
+
+/* --- Mode B: Monster Factory --- */
+let selRadIdx = 0;
+let selRootIdx = 0;
+const MONSTER_PALETTES = [
+  ['#A855F7', '#E9D5FF', '#581C87'],
+  ['#EC4899', '#FBCFE8', '#831843'],
+  ['#0EA5E9', '#BAE6FD', '#0C4A6E'],
+  ['#10B981', '#A7F3D0', '#064E3B'],
+  ['#F97316', '#FED7AA', '#7C2D12'],
+  ['#EAB308', '#FEF08A', '#713F12'],
+];
+
+function buildMonsterSVG(radSym, rootChar, colorIdx) {
+  const [body, belly, dark] = MONSTER_PALETTES[colorIdx % MONSTER_PALETTES.length];
+  return `
+  <svg width="168" height="168" viewBox="0 0 168 168" xmlns="http://www.w3.org/2000/svg">
+    <path d="M48 44 Q34 16 48 12" stroke="${dark}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="48" cy="14" r="8" fill="#FDE047" stroke="${dark}" stroke-width="3"/>
+    <path d="M120 44 Q134 16 120 12" stroke="${dark}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="120" cy="14" r="8" fill="#FDE047" stroke="${dark}" stroke-width="3"/>
+    <path d="M26 96 Q8 84 16 70" stroke="${body}" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M142 96 Q160 84 152 70" stroke="${body}" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <ellipse cx="58" cy="152" rx="18" ry="10" fill="${dark}"/>
+    <ellipse cx="110" cy="152" rx="18" ry="10" fill="${dark}"/>
+    <rect x="26" y="34" width="116" height="114" rx="48" fill="${body}" stroke="${dark}" stroke-width="4"/>
+    <circle cx="62" cy="64" r="14" fill="#FFFFFF" stroke="${dark}" stroke-width="3"/>
+    <circle cx="106" cy="64" r="14" fill="#FFFFFF" stroke="${dark}" stroke-width="3"/>
+    <circle cx="65" cy="64" r="6" fill="#0F172A"/>
+    <circle cx="109" cy="64" r="6" fill="#0F172A"/>
+    <circle cx="67" cy="61" r="2.2" fill="#FFFFFF"/>
+    <circle cx="111" cy="61" r="2.2" fill="#FFFFFF"/>
+    <path d="M68 84 Q84 96 100 84" stroke="${dark}" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="44" y="96" width="80" height="42" rx="14" fill="${belly}" stroke="${dark}" stroke-width="3"/>
+    <text x="84" y="126" text-anchor="middle" font-size="28" font-weight="900" fill="${dark}" font-family="BiauKai, PingFang TC, sans-serif">${radSym}${rootChar}</text>
+  </svg>`;
+}
+
+function initFactoryUI() {
+  const rGrid = document.getElementById('factoryRadGrid');
+  rGrid.innerHTML = '';
+  FACTORY_RADICALS.forEach((r, idx) => {
+    const b = document.createElement('button');
+    b.className = 'pick-btn' + (idx === selRadIdx ? ' selected' : '');
+    b.innerHTML = `<span>${r.sym}</span><small>${r.name}</small>`;
+    b.onclick = () => { selRadIdx = idx; sfxTap(); renderFactorySelection(); fuseFactory(); };
+    rGrid.appendChild(b);
+  });
+
+  const rtGrid = document.getElementById('factoryRootGrid');
+  rtGrid.innerHTML = '';
+  FACTORY_ROOTS.forEach((rt, idx) => {
+    const b = document.createElement('button');
+    b.className = 'pick-btn root-sel' + (idx === selRootIdx ? ' selected' : '');
+    b.innerHTML = `<span>${rt.char}</span>`;
+    b.onclick = () => { selRootIdx = idx; sfxTap(); renderFactorySelection(); fuseFactory(); };
+    rtGrid.appendChild(b);
+  });
+  fuseFactory(true);
+}
+
+function renderFactorySelection() {
+  document.querySelectorAll('#factoryRadGrid .pick-btn').forEach((b, i) => b.classList.toggle('selected', i === selRadIdx));
+  document.querySelectorAll('#factoryRootGrid .pick-btn').forEach((b, i) => b.classList.toggle('selected', i === selRootIdx));
+}
+
+function fuseFactory(silent = false) {
+  const rad = FACTORY_RADICALS[selRadIdx];
+  const root = FACTORY_ROOTS[selRootIdx];
+  const key = `${rad.sym}+${root.char}`;
+  const box = document.getElementById('factoryResult');
+
+  if (FACTORY_REAL[key]) {
+    const info = FACTORY_REAL[key];
+    box.className = 'factory-result';
+    const isNew = !state.collectedHanzi[info.char];
+    collectHanzi(info.char, info.zy, info.word, info.emoji);
+    if (!silent) {
+      sfxSuccess();
+      if (isNew) { spawnConfetti(); addStar(1); }
+      speak(`合體成功！${rad.name}加${root.char}，變成${info.char}，${info.word}！${info.desc}`);
+    }
+    const safeDesc = cleanTextForSpeech(info.desc).replace(/'/g, '');
+    box.innerHTML = `
+      <div style="font-size:var(--fs-body); font-weight:900; color:#0F766E; margin-bottom:10px;">✨ ${zyHTML('合體成功！發現真實國字！')}</div>
+      <div class="win-top">
+        <div class="win-char-card">${renderSingleCharZy(info.char, info.zy)}</div>
+        <div class="win-emoji">${info.emoji}</div>
+      </div>
+      <div class="win-meta" style="color:#134E4A;">
+        <div><span class="win-word-pill">${zyHTML('例詞：' + info.word)}</span></div>
+        <div style="margin-top:6px;">${zyHTML(info.desc)}</div>
+        <div style="margin-top:12px;">
+          <button class="btn btn-speak" onclick="speak('${info.char}，${info.word}。${safeDesc}')">🔊 ${zyHTML('聽發音')}</button>
+        </div>
+      </div>
+    `;
+  } else {
+    box.className = 'factory-result monster-mode';
+    const colorIdx = (selRadIdx * 5 + selRootIdx * 3) % MONSTER_PALETTES.length;
+    const mName = `${rad.adj}${root.nick}怪`;
+    const mPower = `一隻${root.vibe}${rad.theme}怪獸，${rad.power}`;
+    const isNewMonster = !state.collectedMonsters[key];
+
+    if (isNewMonster) {
+      state.collectedMonsters[key] = { key, radSym: rad.sym, rootChar: root.char, name: mName, power: mPower, colorIdx };
+      saveState();
+      if (!silent) addStar(1);
+    }
+    updateRadicalProgress();
+
+    if (!silent) {
+      sfxMagic();
+      if (isNewMonster) spawnConfetti();
+      speak(`哇！誕生了假字怪獸，${mName}！牠是${cleanTextForSpeech(mPower)}`);
+    }
+
+    const safeSpeech = cleanTextForSpeech(`大家好，我是${mName}！我是${mPower}`).replace(/'/g, '');
+    box.innerHTML = `
+      <div style="font-size:var(--fs-body); font-weight:900; color:#7E22CE; margin-bottom:8px;">🔮 ${zyHTML('哇！誕生了全新假字怪獸！')}</div>
+      <div class="monster-svg-wrap">${buildMonsterSVG(rad.sym, root.char, colorIdx)}</div>
+      <div style="font-size:calc(var(--fs-body) + 6px); font-weight:900; color:#581C87; margin-top:6px;">👾 ${zyHTML(mName)}</div>
+      <div style="font-size:var(--fs-body); font-weight:700; color:#6B21A8; line-height:1.75; margin:8px auto; max-width:560px;">${zyHTML(mPower)}</div>
+      <div style="font-size:var(--fs-sub); font-weight:800; color:#9333EA; margin-bottom:10px;">
+        ${zyHTML(isNewMonster ? '⭐ 已收進你的假字怪獸園囉！' : '這隻怪獸你已經收集過囉！')}
+      </div>
+      <button class="btn btn-primary btn-colored" onclick="speak('${safeSpeech}')">🔊 ${zyHTML('聽怪獸介紹')}</button>
+    `;
+  }
+}
+
+/* ==================== TAB 3: IMPOSTOR FINDER ==================== */
+let curImpostor = null;
+let impostorSolvedNow = false;
+
+function setImpostorSize(n) { sfxTap(); state.impostorGridSize = n; saveState(); renderImpostor(); }
+
+function renderImpostor() {
+  impostorSolvedNow = false;
+  const n = state.impostorGridSize || 3;
+  document.getElementById('btnGrid3').className = 'btn ' + (n === 3 ? 'btn-orange btn-colored' : 'btn-skip');
+  document.getElementById('btnGrid4').className = 'btn ' + (n === 4 ? 'btn-orange btn-colored' : 'btn-skip');
+  document.getElementById('impostorProgress').innerHTML =
+    zyHTML('進度') + ` ${state.solvedImpostors.length} / ${IMPOSTOR_PAIRS.length}`;
+
+  const grid = document.getElementById('impostorGrid');
+  grid.className = 'imp-grid ' + (n === 3 ? 'g3' : 'g4');
+  grid.innerHTML = '';
+
+  const total = n * n;
+  const impIdx = Math.floor(Math.random() * total);
+  const swap = Math.random() < 0.5;
+  const normalChar = swap ? curImpostor.impostor : curImpostor.normal;
+  const normalZy   = swap ? curImpostor.impostorZy : curImpostor.normalZy;
+  const impChar    = swap ? curImpostor.normal : curImpostor.impostor;
+  const impZy      = swap ? curImpostor.normalZy : curImpostor.impostorZy;
+
+  const res = document.getElementById('impostorResult');
+  res.className = 'result-box';
+  res.innerHTML = '';
+
+  for (let i = 0; i < total; i++) {
+    const cell = document.createElement('button');
+    cell.className = 'imp-cell';
+    cell.textContent = i === impIdx ? impChar : normalChar;
+    cell.onclick = () => {
+      if (impostorSolvedNow) return;
+      if (i === impIdx) {
+        impostorSolvedNow = true;
+        cell.classList.add('found');
+        document.querySelectorAll('#impostorGrid .imp-cell').forEach(c => c.disabled = true);
+        sfxSuccess();
+        spawnConfetti();
+        if (!state.solvedImpostors.includes(curImpostor.id)) state.solvedImpostors.push(curImpostor.id);
+        collectHanzi(normalChar, normalZy, normalChar, '🔍');
+        collectHanzi(impChar, impZy, impChar, '🕵️');
+        addStar(1);
+        document.getElementById('impostorProgress').innerHTML =
+          zyHTML('進度') + ` ${state.solvedImpostors.length} / ${IMPOSTOR_PAIRS.length}`;
+
+        res.className = 'result-box win show';
+        res.innerHTML = `
+          <div class="win-top">
+            <div class="win-char-card">${renderSingleCharZy(normalChar, normalZy)}</div>
+            <div style="font-size:32px; font-weight:900; color:#EA580C;">VS</div>
+            <div class="win-char-card" style="border-color:#EA580C;">${renderSingleCharZy(impChar, impZy)}</div>
+          </div>
+          <div class="win-meta">
+            <div>🎉 ${zyHTML('抓到臥底了！你好厲害！')}</div>
+            <div style="margin-top:8px;">🕵️ ${zyHTML(curImpostor.tip)}</div>
+            <div style="margin-top:14px;">
+              <button class="btn btn-orange btn-colored" onclick="nextImpostor(true)">➡️ ${zyHTML('下一關')}</button>
+            </div>
+          </div>
+        `;
+        speak(`抓到臥底了！臥底是${impChar}！${curImpostor.tip}`);
+      } else {
+        sfxWrong();
+        cell.classList.add('wrong');
+        cell.disabled = true;
+        res.className = 'result-box try show';
+        res.innerHTML = '👀 ' + zyHTML('這不是臥底喔，再仔細看一看！');
+      }
+    };
+    grid.appendChild(cell);
+  }
+}
+
+function nextImpostor(manual = false) {
+  if (manual) sfxTap();
+  curImpostor = pickSmartQuestion(IMPOSTOR_PAIRS, state.solvedImpostors, curImpostor ? curImpostor.id : null);
+  renderImpostor();
+}
+
+/* ==================== TAB 4: MAGIC BOOK ==================== */
+let curBookTab = 'badges';
+function switchBookTab(t) {
+  sfxTap();
+  curBookTab = t;
+  document.getElementById('bookTabBadges').classList.toggle('active', t === 'badges');
+  document.getElementById('bookTabHanzi').classList.toggle('active', t === 'hanzi');
+  document.getElementById('bookTabMonsters').classList.toggle('active', t === 'monsters');
+  renderBook();
+}
+
+function renderBook() {
+  const hList = Object.values(state.collectedHanzi);
+  const mList = Object.values(state.collectedMonsters);
+  document.getElementById('bookStats').innerHTML = `⭐ ${state.stars} ｜ 📖 ${hList.length} ｜ 👾 ${mList.length}`;
+
+  const wrap = document.getElementById('bookContent');
+  if (curBookTab === 'badges') {
+    wrap.innerHTML = `<div class="badge-grid">${BADGES.map(b => {
+      const unlocked = state.stars >= b.stars;
+      return `
+        <div class="badge-card ${unlocked ? '' : 'locked'}">
+          <div class="badge-icon">${unlocked ? b.icon : '🔒'}</div>
+          <div class="badge-name">${zyHTML(b.name)}</div>
+          <div class="badge-desc">${zyHTML(unlocked ? '已解鎖！' : b.desc)}</div>
+          <div style="margin-top:8px; font-weight:900; color:${unlocked ? '#D97706' : '#94A3B8'};">⭐ ${b.stars}</div>
+        </div>
+      `;
+    }).join('')}</div>`;
+  } else if (curBookTab === 'hanzi') {
+    if (hList.length === 0) {
+      wrap.innerHTML = `<div class="empty-state">📖 ${zyHTML('還沒有收集到國字喔，快去闖關吧！')}</div>`;
+      return;
+    }
+    wrap.innerHTML = `
+      <div style="text-align:center; margin-bottom:12px; font-size:var(--fs-sub); color:#475569; font-weight:800;">
+        🔊 ${zyHTML('點一下國字可以聽發音喔！')}
+      </div>
+      <div class="hanzi-grid">${hList.map(item => `
+        <button class="hanzi-card" onclick="sfxTap(); speak('${item.char}，${item.word}')">
+          <div class="hanzi-big">${renderSingleCharZy(item.char, item.zy)}</div>
+          <div class="hanzi-word">${item.emoji || '✨'} ${zyHTML(item.word)}</div>
+        </button>
+      `).join('')}</div>
+    `;
+  } else {
+    if (mList.length === 0) {
+      wrap.innerHTML = `<div class="empty-state">👾 ${zyHTML('還沒有創造怪獸喔，快去怪獸工廠玩吧！')}</div>`;
+      return;
+    }
+    wrap.innerHTML = `
+      <div style="text-align:center; margin-bottom:12px; font-size:var(--fs-sub); color:#7E22CE; font-weight:800;">
+        🔊 ${zyHTML('點一下怪獸可以聽超能力喔！')}
+      </div>
+      <div class="monster-zoo-grid">${mList.map(m => {
+        const sp = cleanTextForSpeech(`我是${m.name}！我是${m.power}`).replace(/'/g, '');
+        return `
+          <div class="monster-card" onclick="sfxMagic(); speak('${sp}')">
+            <div style="transform:scale(0.78); margin:-14px auto -18px;">${buildMonsterSVG(m.radSym, m.rootChar, m.colorIdx)}</div>
+            <div style="font-size:20px; font-weight:900; color:#581C87;">${zyHTML(m.name)}</div>
+            <div style="font-size:15px; color:#6B21A8; margin-top:6px; line-height:1.6;">${zyHTML(m.power)}</div>
+          </div>
+        `;
+      }).join('')}</div>
+    `;
+  }
+}
+
+function confirmResetProgress() {
+  if (confirm('確定要清除所有星星和圖鑑紀錄嗎？')) {
+    state.stars = 0;
+    state.solvedStrokes = [];
+    state.solvedRadicals = [];
+    state.solvedImpostors = [];
+    state.collectedHanzi = {};
+    state.collectedMonsters = {};
+    state.unlockedBadges = [];
+    saveState();
+    updateHeaderControls();
+    nextStrokeQuestion();
+    nextRadicalQuestion();
+    nextImpostor();
+    renderBook();
+    showToast('全部進度已清除！');
+  }
+}
+
+loadState();
+hydrateStaticZy();
+updateHeaderControls();
+nextStrokeQuestion();
+nextRadicalQuestion();
+initFactoryUI();
+nextImpostor();
+</script>
+</body>
+</html>
